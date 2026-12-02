@@ -1,0 +1,219 @@
+#X3D V4.1 utf8
+PROFILE Interchange
+
+# --------------------------------------------------------------------------
+# Demo of TimeSensor events cycleCount, cycleComplete, cycleCompleteTime.
+#
+# See:
+# - spec: https://www.web3d.org/specifications/X3Dv4Draft/ISO-IEC19775-1v4.1-CD/Part01/components/time.html#TimeSensor
+# - initial email: https://web3d.org/pipermail/x3d-public_web3d.org/2026-September/022970.html
+#
+# Components:
+#
+# - Yellow ball animates up and down.
+#   Each cycle (2 seconds) ends when the ball is down.
+#
+# - Each time the ball is down, cycleCount grows by 1,
+#   which moves the box alongside it up, and shows the new cycleCount value.
+#   The cycleCount is routed to Switch.whichChoice to show the effect.
+#   After 10 cycles, the box disappears, as whichChoice >= 10 shows nothing.
+#
+# - All new events (cycleCount, cycleComplete, cycleCompleteTime)
+#   are also routed to Logger, so you can see them in the log
+#   ( https://castle-engine.io/log  ).
+#
+# - Blue ball animates up and down just once (also 2 seconds),
+#   as its TimeSensor has loop FALSE.
+#   When it ends (ball is down), its cycleCount changes from 0 to 1,
+#   and the box alongside it moves up.
+#
+#   Click on the blue ball to start it again: cycleCount is 0 again
+#   (box moves down), and changes to 1 when the ball is down.
+#
+# - Floor shows the level of cycleCount = 0.
+# --------------------------------------------------------------------------
+
+# Box with a text label, placed at given height.
+PROTO CountStep [
+  initializeOnly SFVec3f translation 0 0 0
+  initializeOnly MFString label ""
+  initializeOnly SFColor boxColor 1 1 1
+]
+{
+  Transform {
+    translation IS translation
+    children [
+      Shape {
+        appearance Appearance {
+          material Material { diffuseColor IS boxColor }
+        }
+        geometry Box { size 0.4 0.4 0.4 }
+      }
+      Transform {
+        translation 0.4 0 0
+        children Shape {
+          appearance Appearance {
+            material Material { diffuseColor 1 1 1 }
+          }
+          geometry Text {
+            string IS label
+            fontStyle FontStyle {
+              size 0.4
+              justify [ "BEGIN" "MIDDLE" ]
+            }
+          }
+        }
+      }
+    ]
+  }
+}
+
+# Floor -----------------------------------------------------------------------
+
+# Balls touch the floor when down, box for cycleCount = 0 stands on the floor.
+Shape {
+  appearance Appearance {
+    material UnlitMaterial { emissiveColor 0.35 0.35 0.4 }
+  }
+  geometry IndexedFaceSet {
+    solid FALSE
+    coord Coordinate {
+      point [
+        -1.5 -0.5 -2,
+        11   -0.5 -2,
+        11   -0.5  2,
+        -1.5 -0.5  2,
+      ]
+    }
+    coordIndex [ 0 3 2 1 -1 ]
+  }
+}
+
+# Yellow ball (looping) -------------------------------------------------------
+
+DEF YellowSensor TimeSensor {
+  cycleInterval 2
+  loop TRUE
+}
+
+DEF YellowBall Transform {
+  children Shape {
+    appearance Appearance {
+      material Material { diffuseColor 1 1 0 }
+    }
+    geometry Sphere { radius 0.5 }
+  }
+}
+
+DEF YellowBallInterpolator PositionInterpolator {
+  key [ 0 0.5 1 ]
+  keyValue [ 0 0 0, 0 3 0, 0 0 0 ]
+}
+
+ROUTE YellowSensor.fraction_changed TO YellowBallInterpolator.set_fraction
+ROUTE YellowBallInterpolator.value_changed TO YellowBall.set_translation
+
+# Box alongside, moves up with each cycleCount.
+Transform {
+  translation 1.5 -0.3 0
+  children DEF YellowCountSwitch Switch {
+    whichChoice 0
+    children [
+      CountStep { translation 0 0   0 label "cycleCount: 0" boxColor 1 1 0 }
+      CountStep { translation 0 0.5 0 label "cycleCount: 1" boxColor 1 1 0 }
+      CountStep { translation 0 1   0 label "cycleCount: 2" boxColor 1 1 0 }
+      CountStep { translation 0 1.5 0 label "cycleCount: 3" boxColor 1 1 0 }
+      CountStep { translation 0 2   0 label "cycleCount: 4" boxColor 1 1 0 }
+      CountStep { translation 0 2.5 0 label "cycleCount: 5" boxColor 1 1 0 }
+      CountStep { translation 0 3   0 label "cycleCount: 6" boxColor 1 1 0 }
+      CountStep { translation 0 3.5 0 label "cycleCount: 7" boxColor 1 1 0 }
+      CountStep { translation 0 4   0 label "cycleCount: 8" boxColor 1 1 0 }
+      CountStep { translation 0 4.5 0 label "cycleCount: 9" boxColor 1 1 0 }
+    ]
+  }
+}
+
+ROUTE YellowSensor.cycleCount TO YellowCountSwitch.whichChoice
+
+# Blue ball (non-looping) -----------------------------------------------------
+
+DEF BlueSensor TimeSensor {
+  cycleInterval 2
+  loop FALSE
+}
+
+DEF BlueBall Transform {
+  translation 6 0 0
+  children [
+    DEF BlueTouch TouchSensor {
+      description "Click to start the blue ball again"
+    }
+    Shape {
+      appearance Appearance {
+        material Material { diffuseColor 0.2 0.5 1 }
+      }
+      geometry Sphere { radius 0.5 }
+    }
+  ]
+}
+
+ROUTE BlueTouch.touchTime TO BlueSensor.set_startTime
+
+# Start the blue ball when the scene is loaded.
+DEF StartProximity ProximitySensor {
+  size 10000 10000 10000
+}
+
+ROUTE StartProximity.enterTime TO BlueSensor.set_startTime
+
+# For now, use this time to also start looping YellowSensor.
+# Otherwise red ball animation would not be synchronized,
+# as it started in theory in some distant past.
+#
+# TODO: This will be unnecessary once we implement
+# """If a time-dependent is initialized and activated with loop
+# field equal to TRUE, then the startTime field shall first be set
+# to the value of the activation time."
+# from https://www.web3d.org/specifications/X3Dv4Draft/ISO-IEC19775-1v4.1-CD/Part01/components/time.html#X3DTimeDependentNode
+ROUTE StartProximity.enterTime TO YellowSensor.set_startTime
+
+DEF BlueBallInterpolator PositionInterpolator {
+  key [ 0 0.5 1 ]
+  keyValue [ 6 0 0, 6 3 0, 6 0 0 ]
+}
+
+ROUTE BlueSensor.fraction_changed TO BlueBallInterpolator.set_fraction
+ROUTE BlueBallInterpolator.value_changed TO BlueBall.set_translation
+
+# Box alongside, moves up once, when the only cycle completes.
+Transform {
+  translation 7.5 -0.3 0
+  children DEF BlueCountSwitch Switch {
+    whichChoice 0
+    children [
+      CountStep { translation 0 0   0 label "cycleCount: 0" boxColor 0.2 0.5 1 }
+      CountStep { translation 0 0.5 0 label "cycleCount: 1" boxColor 0.2 0.5 1 }
+    ]
+  }
+}
+
+ROUTE BlueSensor.cycleCount TO BlueCountSwitch.whichChoice
+
+# Log new events --------------------------------------------------------------
+
+DEF CycleLogger Logger {
+  level 3
+}
+
+ROUTE YellowSensor.cycleCount TO CycleLogger.write
+ROUTE YellowSensor.cycleComplete TO CycleLogger.write
+ROUTE YellowSensor.cycleCompleteTime TO CycleLogger.write
+
+ROUTE BlueSensor.cycleCount TO CycleLogger.write
+ROUTE BlueSensor.cycleComplete TO CycleLogger.write
+ROUTE BlueSensor.cycleCompleteTime TO CycleLogger.write
+
+Viewpoint {
+  position 4.75 3.5 12
+  orientation 1 0 0 -0.15
+}
