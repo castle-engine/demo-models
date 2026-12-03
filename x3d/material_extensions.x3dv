@@ -1,0 +1,271 @@
+#X3D V4.0 utf8
+PROFILE Interchange
+COMPONENT X_ITE:1
+
+# --------------------------------------------------------------------------
+# Demo of X_ITE material extensions.
+#
+# X_ITE defines X3D nodes that express glTF KHR_materials_* extensions,
+# like ClearcoatMaterialExtension or SheenMaterialExtension.
+# They are placed in the "extensions" field of PhysicalMaterial.
+#
+# See:
+# - https://create3000.github.io/x_ite/components/overview/
+# - https://web3d.org/pipermail/x3d-public_web3d.org/2024-June/020587.html
+# - https://castle-engine.io/roadmap#gltf_material_features
+#
+# Castle Game Engine can parse (and save back) all these nodes,
+# but doesn't implement their functionality (rendering) yet.
+# So the extensions have no visible effect in Castle Game Engine now.
+#
+# Note: X_ITE requires EnvironmentLight to show the effect
+# of most material extensions. This is also TODO for CGE.
+# --------------------------------------------------------------------------
+
+Viewpoint {
+  position 0 -0.5 15
+  description "All spheres"
+}
+
+NavigationInfo {
+  type ["EXAMINE", "ANY"]
+}
+
+# Sphere with a given material, with a text label below.
+PROTO MaterialSphere [
+  initializeOnly SFVec3f translation 0 0 0
+  initializeOnly MFString label ""
+  initializeOnly SFNode material NULL
+] {
+  Transform {
+    translation IS translation
+    children [
+      Shape {
+        appearance Appearance {
+          material IS material
+        }
+        geometry Sphere { }
+      }
+      Transform {
+        translation 0 -1.3 0
+        children Shape {
+          appearance Appearance {
+            material UnlitMaterial { emissiveColor 1 1 0.5 }
+          }
+          geometry Text {
+            string IS label
+            fontStyle FontStyle { justify ["MIDDLE", "FIRST"] size 0.3 }
+          }
+        }
+      }
+    ]
+  }
+}
+
+# Row 1 ---------------------------------------------------------------------
+
+MaterialSphere {
+  translation -7 4 0
+  label ["Anisotropy", "MaterialExtension"]
+  material PhysicalMaterial {
+    baseColor 0.8 0.5 0.2
+    metallic 0.5
+    roughness 0.3
+    extensions AnisotropyMaterialExtension {
+      anisotropyStrength 0.6
+      anisotropyRotation 1.5708
+    }
+  }
+}
+
+MaterialSphere {
+  translation -3.5 4 0
+  label ["Clearcoat", "MaterialExtension"]
+  material PhysicalMaterial {
+    baseColor 0.8 0.8 0.2
+    metallic 0
+    roughness 0.5
+    extensions ClearcoatMaterialExtension {
+      clearcoat 1
+      clearcoatRoughness 0.1
+      clearcoatTexture ImageTexture { url "../textures/chequered.png" }
+    }
+  }
+}
+
+MaterialSphere {
+  translation 0 4 0
+  label ["DiffuseTransmission", "MaterialExtension"]
+  material PhysicalMaterial {
+    baseColor 0.5 0.8 0.2
+    metallic 0
+    roughness 0.5
+    extensions DiffuseTransmissionMaterialExtension {
+      diffuseTransmission 0.5
+      diffuseTransmissionColor 1 0.5 0.5
+    }
+  }
+}
+
+MaterialSphere {
+  translation 3.5 4 0
+  label ["Dispersion", "MaterialExtension"]
+  material PhysicalMaterial {
+    baseColor 0.2 0.8 0.2
+    metallic 0
+    roughness 0
+    extensions DispersionMaterialExtension {
+      dispersion 0.5
+    }
+  }
+}
+
+MaterialSphere {
+  translation 7 4 0
+  label ["EmissiveStrength", "MaterialExtension"]
+  material PhysicalMaterial {
+    baseColor 0.2 0.8 0.5
+    emissiveColor 0.2 0.2 0
+    metallic 0
+    roughness 0.5
+    extensions EmissiveStrengthMaterialExtension {
+      emissiveStrength 5
+    }
+  }
+}
+
+# Row 2 ---------------------------------------------------------------------
+
+MaterialSphere {
+  translation -7 0 0
+  label ["IOR", "MaterialExtension"]
+  material PhysicalMaterial {
+    baseColor 0.2 0.8 0.8
+    metallic 0
+    roughness 0.2
+    extensions IORMaterialExtension {
+      indexOfRefraction 2.4
+    }
+  }
+}
+
+MaterialSphere {
+  translation -3.5 0 0
+  label ["Iridescence", "MaterialExtension"]
+  material PhysicalMaterial {
+    baseColor 0.2 0.5 0.8
+    metallic 0
+    roughness 0.2
+    extensions IridescenceMaterialExtension {
+      iridescence 1
+      iridescenceIndexOfRefraction 1.8
+      iridescenceThicknessMinimum 200
+      iridescenceThicknessMaximum 800
+    }
+  }
+}
+
+MaterialSphere {
+  translation 0 0 0
+  label ["Retroreflection", "MaterialExtension"]
+  material PhysicalMaterial {
+    baseColor 0.2 0.2 0.8
+    metallic 0
+    roughness 0.5
+    extensions RetroreflectionMaterialExtension {
+      retroreflection 1
+    }
+  }
+}
+
+MaterialSphere {
+  translation 3.5 0 0
+  label ["Scatter", "MaterialExtension"]
+  material PhysicalMaterial {
+    baseColor 0.5 0.2 0.8
+    metallic 0
+    roughness 0.5
+    extensions ScatterMaterialExtension {
+      scatterStrength 0.8
+      multiscatterColor 1 0.2 0.2
+      scatterAnisotropy 0.3
+    }
+  }
+}
+
+MaterialSphere {
+  translation 7 0 0
+  label ["Sheen", "MaterialExtension"]
+  material PhysicalMaterial {
+    baseColor 0.8 0.2 0.8
+    metallic 0
+    roughness 0.8
+    extensions SheenMaterialExtension {
+      sheenColor 1 1 1
+      sheenRoughness 0.3
+    }
+  }
+}
+
+# Row 3 ---------------------------------------------------------------------
+
+MaterialSphere {
+  translation -5.25 -4 0
+  label ["Specular", "MaterialExtension"]
+  material PhysicalMaterial {
+    baseColor 0.8 0.2 0.5
+    metallic 0
+    roughness 0.3
+    extensions SpecularMaterialExtension {
+      specular 0.5
+      specularColor 0.2 1 0.2
+      specularStrength 2
+    }
+  }
+}
+
+MaterialSphere {
+  translation -1.75 -4 0
+  label ["Transmission", "MaterialExtension"]
+  material PhysicalMaterial {
+    baseColor 1 1 1
+    metallic 0
+    roughness 0
+    extensions TransmissionMaterialExtension {
+      transmission 1
+    }
+  }
+}
+
+MaterialSphere {
+  translation 1.75 -4 0
+  label ["Volume", "MaterialExtension"]
+  material PhysicalMaterial {
+    baseColor 0.5 1 0.5
+    metallic 0
+    roughness 0
+    extensions VolumeMaterialExtension {
+      thickness 1
+      attenuationDistance 2
+      attenuationColor 0.2 1 0.2
+    }
+  }
+}
+
+MaterialSphere {
+  translation 5.25 -4 0
+  label ["Multiple", "extensions"]
+  material PhysicalMaterial {
+    baseColor 1 1 1
+    metallic 0
+    roughness 0.1
+    extensions [
+      TransmissionMaterialExtension { transmission 1 }
+      IORMaterialExtension { indexOfRefraction 1.33 }
+      VolumeMaterialExtension {
+        thickness 0.5
+        attenuationColor 0.5 0.7 1
+      }
+    ]
+  }
+}
