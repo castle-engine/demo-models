@@ -1,0 +1,5702 @@
+{
+  "type": "ifcJSON",
+  "version": "0.0.1",
+  "schemaIdentifier": "IFC4",
+  "originatingSystem": "IFC2JSON_python Version 0.0.1",
+  "preprocessorVersion": "IfcOpenShell 0.8.5",
+  "timeStamp": "2026-12-18T10:04:49",
+  "data": [
+    {
+      "type": "IfcProject",
+      "globalId": "73e060cb-38d2-455f-9bb9-ec7d8b2c8b66",
+      "name": "Materials Test",
+      "representationContexts": [
+        {
+          "type": "IfcGeometricRepresentationContext",
+          "ref": "471be1e4-2e60-4100-9ba5-a51d1a452375"
+        }
+      ],
+      "unitsInContext": {
+        "type": "IfcUnitAssignment",
+        "units": [
+          {
+            "type": "IfcSIUnit",
+            "unitType": "AREAUNIT",
+            "name": "SQUARE_METRE",
+            "dimensions": {
+              "type": "IfcDimensionalExponents",
+              "LengthExponent": 2
+            }
+          },
+          {
+            "type": "IfcSIUnit",
+            "unitType": "VOLUMEUNIT",
+            "name": "CUBIC_METRE",
+            "dimensions": {
+              "type": "IfcDimensionalExponents",
+              "LengthExponent": 3
+            }
+          },
+          {
+            "type": "IfcSIUnit",
+            "unitType": "LENGTHUNIT",
+            "name": "METRE",
+            "dimensions": {
+              "type": "IfcDimensionalExponents",
+              "LengthExponent": 1
+            }
+          }
+        ]
+      },
+      "isDecomposedBy": [
+        {
+          "type": "IfcRelAggregates",
+          "ref": "d26cfe26-564d-46a7-916d-8d02eae9663b"
+        }
+      ]
+    },
+    {
+      "type": "IfcAnnotation",
+      "globalId": "4d00deb5-d36e-4c73-af4a-789910848a8b",
+      "name": "Label A: material",
+      "objectType": "TEXT",
+      "objectPlacement": {
+        "type": "IfcLocalPlacement",
+        "placementRelTo": {
+          "type": "IfcLocalPlacement",
+          "placementRelTo": {
+            "type": "IfcLocalPlacement",
+            "placementRelTo": {
+              "type": "IfcLocalPlacement",
+              "relativePlacement": {
+                "type": "IfcAxis2Placement3D",
+                "location": {
+                  "type": "IfcCartesianPoint",
+                  "coordinates": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ]
+                },
+                "axis": {
+                  "type": "IfcDirection",
+                  "directionRatios": [
+                    0.0,
+                    0.0,
+                    1.0
+                  ]
+                },
+                "refDirection": {
+                  "type": "IfcDirection",
+                  "directionRatios": [
+                    1.0,
+                    0.0,
+                    0.0
+                  ]
+                }
+              }
+            },
+            "relativePlacement": {
+              "type": "IfcAxis2Placement3D",
+              "location": {
+                "type": "IfcCartesianPoint",
+                "coordinates": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              "axis": {
+                "type": "IfcDirection",
+                "directionRatios": [
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              },
+              "refDirection": {
+                "type": "IfcDirection",
+                "directionRatios": [
+                  1.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          },
+          "relativePlacement": {
+            "type": "IfcAxis2Placement3D",
+            "location": {
+              "type": "IfcCartesianPoint",
+              "coordinates": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "axis": {
+              "type": "IfcDirection",
+              "directionRatios": [
+                0.0,
+                0.0,
+                1.0
+              ]
+            },
+            "refDirection": {
+              "type": "IfcDirection",
+              "directionRatios": [
+                1.0,
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        "relativePlacement": {
+          "type": "IfcAxis2Placement3D",
+          "location": {
+            "type": "IfcCartesianPoint",
+            "coordinates": [
+              0.0,
+              -0.01,
+              -0.25
+            ]
+          },
+          "axis": {
+            "type": "IfcDirection",
+            "directionRatios": [
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          "refDirection": {
+            "type": "IfcDirection",
+            "directionRatios": [
+              1.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      "representation": {
+        "type": "IfcProductDefinitionShape",
+        "representations": [
+          {
+            "type": "IfcShapeRepresentation",
+            "ref": "4f02cb79-6a52-4460-a596-2bb602156519"
+          }
+        ]
+      },
+      "containedInStructure": [
+        {
+          "type": "IfcRelContainedInSpatialStructure",
+          "ref": "7433f497-5f57-4b8e-ae85-d6821bd8ccef"
+        }
+      ]
+    },
+    {
+      "type": "IfcAnnotation",
+      "globalId": "58ec7a17-44fd-4764-a258-76fbed4ca626",
+      "name": "Label B: item",
+      "objectType": "TEXT",
+      "objectPlacement": {
+        "type": "IfcLocalPlacement",
+        "placementRelTo": {
+          "type": "IfcLocalPlacement",
+          "placementRelTo": {
+            "type": "IfcLocalPlacement",
+            "placementRelTo": {
+              "type": "IfcLocalPlacement",
+              "relativePlacement": {
+                "type": "IfcAxis2Placement3D",
+                "location": {
+                  "type": "IfcCartesianPoint",
+                  "coordinates": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ]
+                },
+                "axis": {
+                  "type": "IfcDirection",
+                  "directionRatios": [
+                    0.0,
+                    0.0,
+                    1.0
+                  ]
+                },
+                "refDirection": {
+                  "type": "IfcDirection",
+                  "directionRatios": [
+                    1.0,
+                    0.0,
+                    0.0
+                  ]
+                }
+              }
+            },
+            "relativePlacement": {
+              "type": "IfcAxis2Placement3D",
+              "location": {
+                "type": "IfcCartesianPoint",
+                "coordinates": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              "axis": {
+                "type": "IfcDirection",
+                "directionRatios": [
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              },
+              "refDirection": {
+                "type": "IfcDirection",
+                "directionRatios": [
+                  1.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          },
+          "relativePlacement": {
+            "type": "IfcAxis2Placement3D",
+            "location": {
+              "type": "IfcCartesianPoint",
+              "coordinates": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "axis": {
+              "type": "IfcDirection",
+              "directionRatios": [
+                0.0,
+                0.0,
+                1.0
+              ]
+            },
+            "refDirection": {
+              "type": "IfcDirection",
+              "directionRatios": [
+                1.0,
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        "relativePlacement": {
+          "type": "IfcAxis2Placement3D",
+          "location": {
+            "type": "IfcCartesianPoint",
+            "coordinates": [
+              2.0,
+              -0.01,
+              -0.25
+            ]
+          },
+          "axis": {
+            "type": "IfcDirection",
+            "directionRatios": [
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          "refDirection": {
+            "type": "IfcDirection",
+            "directionRatios": [
+              1.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      "representation": {
+        "type": "IfcProductDefinitionShape",
+        "representations": [
+          {
+            "type": "IfcShapeRepresentation",
+            "ref": "79f6af2b-b3a0-4360-b4ec-153c818b6b56"
+          }
+        ]
+      },
+      "containedInStructure": [
+        {
+          "type": "IfcRelContainedInSpatialStructure",
+          "ref": "7433f497-5f57-4b8e-ae85-d6821bd8ccef"
+        }
+      ]
+    },
+    {
+      "type": "IfcAnnotation",
+      "globalId": "b71d6a3e-db72-4b72-976f-d0a4887dce85",
+      "name": "Label C: item > material",
+      "objectType": "TEXT",
+      "objectPlacement": {
+        "type": "IfcLocalPlacement",
+        "placementRelTo": {
+          "type": "IfcLocalPlacement",
+          "placementRelTo": {
+            "type": "IfcLocalPlacement",
+            "placementRelTo": {
+              "type": "IfcLocalPlacement",
+              "relativePlacement": {
+                "type": "IfcAxis2Placement3D",
+                "location": {
+                  "type": "IfcCartesianPoint",
+                  "coordinates": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ]
+                },
+                "axis": {
+                  "type": "IfcDirection",
+                  "directionRatios": [
+                    0.0,
+                    0.0,
+                    1.0
+                  ]
+                },
+                "refDirection": {
+                  "type": "IfcDirection",
+                  "directionRatios": [
+                    1.0,
+                    0.0,
+                    0.0
+                  ]
+                }
+              }
+            },
+            "relativePlacement": {
+              "type": "IfcAxis2Placement3D",
+              "location": {
+                "type": "IfcCartesianPoint",
+                "coordinates": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              "axis": {
+                "type": "IfcDirection",
+                "directionRatios": [
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              },
+              "refDirection": {
+                "type": "IfcDirection",
+                "directionRatios": [
+                  1.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          },
+          "relativePlacement": {
+            "type": "IfcAxis2Placement3D",
+            "location": {
+              "type": "IfcCartesianPoint",
+              "coordinates": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "axis": {
+              "type": "IfcDirection",
+              "directionRatios": [
+                0.0,
+                0.0,
+                1.0
+              ]
+            },
+            "refDirection": {
+              "type": "IfcDirection",
+              "directionRatios": [
+                1.0,
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        "relativePlacement": {
+          "type": "IfcAxis2Placement3D",
+          "location": {
+            "type": "IfcCartesianPoint",
+            "coordinates": [
+              4.0,
+              -0.01,
+              -0.25
+            ]
+          },
+          "axis": {
+            "type": "IfcDirection",
+            "directionRatios": [
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          "refDirection": {
+            "type": "IfcDirection",
+            "directionRatios": [
+              1.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      "representation": {
+        "type": "IfcProductDefinitionShape",
+        "representations": [
+          {
+            "type": "IfcShapeRepresentation",
+            "ref": "6f45c1f6-7561-4ef7-abef-2698a9daa16e"
+          }
+        ]
+      },
+      "containedInStructure": [
+        {
+          "type": "IfcRelContainedInSpatialStructure",
+          "ref": "7433f497-5f57-4b8e-ae85-d6821bd8ccef"
+        }
+      ]
+    },
+    {
+      "type": "IfcAnnotation",
+      "globalId": "e82bf810-d37e-4919-958b-e0f337875a80",
+      "name": "Label D: type material",
+      "objectType": "TEXT",
+      "objectPlacement": {
+        "type": "IfcLocalPlacement",
+        "placementRelTo": {
+          "type": "IfcLocalPlacement",
+          "placementRelTo": {
+            "type": "IfcLocalPlacement",
+            "placementRelTo": {
+              "type": "IfcLocalPlacement",
+              "relativePlacement": {
+                "type": "IfcAxis2Placement3D",
+                "location": {
+                  "type": "IfcCartesianPoint",
+                  "coordinates": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ]
+                },
+                "axis": {
+                  "type": "IfcDirection",
+                  "directionRatios": [
+                    0.0,
+                    0.0,
+                    1.0
+                  ]
+                },
+                "refDirection": {
+                  "type": "IfcDirection",
+                  "directionRatios": [
+                    1.0,
+                    0.0,
+                    0.0
+                  ]
+                }
+              }
+            },
+            "relativePlacement": {
+              "type": "IfcAxis2Placement3D",
+              "location": {
+                "type": "IfcCartesianPoint",
+                "coordinates": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              "axis": {
+                "type": "IfcDirection",
+                "directionRatios": [
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              },
+              "refDirection": {
+                "type": "IfcDirection",
+                "directionRatios": [
+                  1.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          },
+          "relativePlacement": {
+            "type": "IfcAxis2Placement3D",
+            "location": {
+              "type": "IfcCartesianPoint",
+              "coordinates": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "axis": {
+              "type": "IfcDirection",
+              "directionRatios": [
+                0.0,
+                0.0,
+                1.0
+              ]
+            },
+            "refDirection": {
+              "type": "IfcDirection",
+              "directionRatios": [
+                1.0,
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        "relativePlacement": {
+          "type": "IfcAxis2Placement3D",
+          "location": {
+            "type": "IfcCartesianPoint",
+            "coordinates": [
+              6.0,
+              -0.01,
+              -0.25
+            ]
+          },
+          "axis": {
+            "type": "IfcDirection",
+            "directionRatios": [
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          "refDirection": {
+            "type": "IfcDirection",
+            "directionRatios": [
+              1.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      "representation": {
+        "type": "IfcProductDefinitionShape",
+        "representations": [
+          {
+            "type": "IfcShapeRepresentation",
+            "ref": "aef207d7-4b17-46e0-a7b3-be47d428b61f"
+          }
+        ]
+      },
+      "containedInStructure": [
+        {
+          "type": "IfcRelContainedInSpatialStructure",
+          "ref": "7433f497-5f57-4b8e-ae85-d6821bd8ccef"
+        }
+      ]
+    },
+    {
+      "type": "IfcAnnotation",
+      "globalId": "e2c79bc1-0141-44b1-a28b-80d77104edf4",
+      "name": "Label E: layer set",
+      "objectType": "TEXT",
+      "objectPlacement": {
+        "type": "IfcLocalPlacement",
+        "placementRelTo": {
+          "type": "IfcLocalPlacement",
+          "placementRelTo": {
+            "type": "IfcLocalPlacement",
+            "placementRelTo": {
+              "type": "IfcLocalPlacement",
+              "relativePlacement": {
+                "type": "IfcAxis2Placement3D",
+                "location": {
+                  "type": "IfcCartesianPoint",
+                  "coordinates": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ]
+                },
+                "axis": {
+                  "type": "IfcDirection",
+                  "directionRatios": [
+                    0.0,
+                    0.0,
+                    1.0
+                  ]
+                },
+                "refDirection": {
+                  "type": "IfcDirection",
+                  "directionRatios": [
+                    1.0,
+                    0.0,
+                    0.0
+                  ]
+                }
+              }
+            },
+            "relativePlacement": {
+              "type": "IfcAxis2Placement3D",
+              "location": {
+                "type": "IfcCartesianPoint",
+                "coordinates": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              "axis": {
+                "type": "IfcDirection",
+                "directionRatios": [
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              },
+              "refDirection": {
+                "type": "IfcDirection",
+                "directionRatios": [
+                  1.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          },
+          "relativePlacement": {
+            "type": "IfcAxis2Placement3D",
+            "location": {
+              "type": "IfcCartesianPoint",
+              "coordinates": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "axis": {
+              "type": "IfcDirection",
+              "directionRatios": [
+                0.0,
+                0.0,
+                1.0
+              ]
+            },
+            "refDirection": {
+              "type": "IfcDirection",
+              "directionRatios": [
+                1.0,
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        "relativePlacement": {
+          "type": "IfcAxis2Placement3D",
+          "location": {
+            "type": "IfcCartesianPoint",
+            "coordinates": [
+              8.0,
+              -0.01,
+              -0.25
+            ]
+          },
+          "axis": {
+            "type": "IfcDirection",
+            "directionRatios": [
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          "refDirection": {
+            "type": "IfcDirection",
+            "directionRatios": [
+              1.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      "representation": {
+        "type": "IfcProductDefinitionShape",
+        "representations": [
+          {
+            "type": "IfcShapeRepresentation",
+            "ref": "866bbb9f-b237-4ed3-8481-27301c360ec8"
+          }
+        ]
+      },
+      "containedInStructure": [
+        {
+          "type": "IfcRelContainedInSpatialStructure",
+          "ref": "7433f497-5f57-4b8e-ae85-d6821bd8ccef"
+        }
+      ]
+    },
+    {
+      "type": "IfcAnnotation",
+      "globalId": "785f613a-1d19-4bc9-891d-214f49df8e06",
+      "name": "Label F: FreeCAD style",
+      "objectType": "TEXT",
+      "objectPlacement": {
+        "type": "IfcLocalPlacement",
+        "placementRelTo": {
+          "type": "IfcLocalPlacement",
+          "placementRelTo": {
+            "type": "IfcLocalPlacement",
+            "placementRelTo": {
+              "type": "IfcLocalPlacement",
+              "relativePlacement": {
+                "type": "IfcAxis2Placement3D",
+                "location": {
+                  "type": "IfcCartesianPoint",
+                  "coordinates": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ]
+                },
+                "axis": {
+                  "type": "IfcDirection",
+                  "directionRatios": [
+                    0.0,
+                    0.0,
+                    1.0
+                  ]
+                },
+                "refDirection": {
+                  "type": "IfcDirection",
+                  "directionRatios": [
+                    1.0,
+                    0.0,
+                    0.0
+                  ]
+                }
+              }
+            },
+            "relativePlacement": {
+              "type": "IfcAxis2Placement3D",
+              "location": {
+                "type": "IfcCartesianPoint",
+                "coordinates": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              "axis": {
+                "type": "IfcDirection",
+                "directionRatios": [
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              },
+              "refDirection": {
+                "type": "IfcDirection",
+                "directionRatios": [
+                  1.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          },
+          "relativePlacement": {
+            "type": "IfcAxis2Placement3D",
+            "location": {
+              "type": "IfcCartesianPoint",
+              "coordinates": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "axis": {
+              "type": "IfcDirection",
+              "directionRatios": [
+                0.0,
+                0.0,
+                1.0
+              ]
+            },
+            "refDirection": {
+              "type": "IfcDirection",
+              "directionRatios": [
+                1.0,
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        "relativePlacement": {
+          "type": "IfcAxis2Placement3D",
+          "location": {
+            "type": "IfcCartesianPoint",
+            "coordinates": [
+              0.0,
+              -0.01,
+              -2.05
+            ]
+          },
+          "axis": {
+            "type": "IfcDirection",
+            "directionRatios": [
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          "refDirection": {
+            "type": "IfcDirection",
+            "directionRatios": [
+              1.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      "representation": {
+        "type": "IfcProductDefinitionShape",
+        "representations": [
+          {
+            "type": "IfcShapeRepresentation",
+            "ref": "99af00b8-e781-4187-abf0-ed401e8802c7"
+          }
+        ]
+      },
+      "containedInStructure": [
+        {
+          "type": "IfcRelContainedInSpatialStructure",
+          "ref": "7433f497-5f57-4b8e-ae85-d6821bd8ccef"
+        }
+      ]
+    },
+    {
+      "type": "IfcAnnotation",
+      "globalId": "e700f08e-a59c-4665-9b93-3604f17b3f3e",
+      "name": "Label G: texture",
+      "objectType": "TEXT",
+      "objectPlacement": {
+        "type": "IfcLocalPlacement",
+        "placementRelTo": {
+          "type": "IfcLocalPlacement",
+          "placementRelTo": {
+            "type": "IfcLocalPlacement",
+            "placementRelTo": {
+              "type": "IfcLocalPlacement",
+              "relativePlacement": {
+                "type": "IfcAxis2Placement3D",
+                "location": {
+                  "type": "IfcCartesianPoint",
+                  "coordinates": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ]
+                },
+                "axis": {
+                  "type": "IfcDirection",
+                  "directionRatios": [
+                    0.0,
+                    0.0,
+                    1.0
+                  ]
+                },
+                "refDirection": {
+                  "type": "IfcDirection",
+                  "directionRatios": [
+                    1.0,
+                    0.0,
+                    0.0
+                  ]
+                }
+              }
+            },
+            "relativePlacement": {
+              "type": "IfcAxis2Placement3D",
+              "location": {
+                "type": "IfcCartesianPoint",
+                "coordinates": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              "axis": {
+                "type": "IfcDirection",
+                "directionRatios": [
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              },
+              "refDirection": {
+                "type": "IfcDirection",
+                "directionRatios": [
+                  1.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          },
+          "relativePlacement": {
+            "type": "IfcAxis2Placement3D",
+            "location": {
+              "type": "IfcCartesianPoint",
+              "coordinates": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "axis": {
+              "type": "IfcDirection",
+              "directionRatios": [
+                0.0,
+                0.0,
+                1.0
+              ]
+            },
+            "refDirection": {
+              "type": "IfcDirection",
+              "directionRatios": [
+                1.0,
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        "relativePlacement": {
+          "type": "IfcAxis2Placement3D",
+          "location": {
+            "type": "IfcCartesianPoint",
+            "coordinates": [
+              2.0,
+              -0.01,
+              -2.05
+            ]
+          },
+          "axis": {
+            "type": "IfcDirection",
+            "directionRatios": [
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          "refDirection": {
+            "type": "IfcDirection",
+            "directionRatios": [
+              1.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      "representation": {
+        "type": "IfcProductDefinitionShape",
+        "representations": [
+          {
+            "type": "IfcShapeRepresentation",
+            "ref": "78586ff8-3968-43f6-8f26-132f59e5701e"
+          }
+        ]
+      },
+      "containedInStructure": [
+        {
+          "type": "IfcRelContainedInSpatialStructure",
+          "ref": "7433f497-5f57-4b8e-ae85-d6821bd8ccef"
+        }
+      ]
+    },
+    {
+      "type": "IfcAnnotation",
+      "globalId": "102804c6-1894-44ac-85b8-09954f51ec76",
+      "name": "Label H: texture + transp.",
+      "objectType": "TEXT",
+      "objectPlacement": {
+        "type": "IfcLocalPlacement",
+        "placementRelTo": {
+          "type": "IfcLocalPlacement",
+          "placementRelTo": {
+            "type": "IfcLocalPlacement",
+            "placementRelTo": {
+              "type": "IfcLocalPlacement",
+              "relativePlacement": {
+                "type": "IfcAxis2Placement3D",
+                "location": {
+                  "type": "IfcCartesianPoint",
+                  "coordinates": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ]
+                },
+                "axis": {
+                  "type": "IfcDirection",
+                  "directionRatios": [
+                    0.0,
+                    0.0,
+                    1.0
+                  ]
+                },
+                "refDirection": {
+                  "type": "IfcDirection",
+                  "directionRatios": [
+                    1.0,
+                    0.0,
+                    0.0
+                  ]
+                }
+              }
+            },
+            "relativePlacement": {
+              "type": "IfcAxis2Placement3D",
+              "location": {
+                "type": "IfcCartesianPoint",
+                "coordinates": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              "axis": {
+                "type": "IfcDirection",
+                "directionRatios": [
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              },
+              "refDirection": {
+                "type": "IfcDirection",
+                "directionRatios": [
+                  1.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          },
+          "relativePlacement": {
+            "type": "IfcAxis2Placement3D",
+            "location": {
+              "type": "IfcCartesianPoint",
+              "coordinates": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "axis": {
+              "type": "IfcDirection",
+              "directionRatios": [
+                0.0,
+                0.0,
+                1.0
+              ]
+            },
+            "refDirection": {
+              "type": "IfcDirection",
+              "directionRatios": [
+                1.0,
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        "relativePlacement": {
+          "type": "IfcAxis2Placement3D",
+          "location": {
+            "type": "IfcCartesianPoint",
+            "coordinates": [
+              4.0,
+              -0.01,
+              -2.05
+            ]
+          },
+          "axis": {
+            "type": "IfcDirection",
+            "directionRatios": [
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          "refDirection": {
+            "type": "IfcDirection",
+            "directionRatios": [
+              1.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      "representation": {
+        "type": "IfcProductDefinitionShape",
+        "representations": [
+          {
+            "type": "IfcShapeRepresentation",
+            "ref": "f37672cf-94d6-4e63-b75f-6351e7a5095e"
+          }
+        ]
+      },
+      "containedInStructure": [
+        {
+          "type": "IfcRelContainedInSpatialStructure",
+          "ref": "7433f497-5f57-4b8e-ae85-d6821bd8ccef"
+        }
+      ]
+    },
+    {
+      "type": "IfcAnnotation",
+      "globalId": "58ed0ded-1d0b-439a-8fd4-f958e2d7c140",
+      "name": "Label I: window",
+      "objectType": "TEXT",
+      "objectPlacement": {
+        "type": "IfcLocalPlacement",
+        "placementRelTo": {
+          "type": "IfcLocalPlacement",
+          "placementRelTo": {
+            "type": "IfcLocalPlacement",
+            "placementRelTo": {
+              "type": "IfcLocalPlacement",
+              "relativePlacement": {
+                "type": "IfcAxis2Placement3D",
+                "location": {
+                  "type": "IfcCartesianPoint",
+                  "coordinates": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ]
+                },
+                "axis": {
+                  "type": "IfcDirection",
+                  "directionRatios": [
+                    0.0,
+                    0.0,
+                    1.0
+                  ]
+                },
+                "refDirection": {
+                  "type": "IfcDirection",
+                  "directionRatios": [
+                    1.0,
+                    0.0,
+                    0.0
+                  ]
+                }
+              }
+            },
+            "relativePlacement": {
+              "type": "IfcAxis2Placement3D",
+              "location": {
+                "type": "IfcCartesianPoint",
+                "coordinates": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              "axis": {
+                "type": "IfcDirection",
+                "directionRatios": [
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              },
+              "refDirection": {
+                "type": "IfcDirection",
+                "directionRatios": [
+                  1.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          },
+          "relativePlacement": {
+            "type": "IfcAxis2Placement3D",
+            "location": {
+              "type": "IfcCartesianPoint",
+              "coordinates": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "axis": {
+              "type": "IfcDirection",
+              "directionRatios": [
+                0.0,
+                0.0,
+                1.0
+              ]
+            },
+            "refDirection": {
+              "type": "IfcDirection",
+              "directionRatios": [
+                1.0,
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        "relativePlacement": {
+          "type": "IfcAxis2Placement3D",
+          "location": {
+            "type": "IfcCartesianPoint",
+            "coordinates": [
+              6.0,
+              -0.01,
+              -2.05
+            ]
+          },
+          "axis": {
+            "type": "IfcDirection",
+            "directionRatios": [
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          "refDirection": {
+            "type": "IfcDirection",
+            "directionRatios": [
+              1.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      "representation": {
+        "type": "IfcProductDefinitionShape",
+        "representations": [
+          {
+            "type": "IfcShapeRepresentation",
+            "ref": "72dea936-f6fa-4b2c-8cb2-78ee3fa84ec6"
+          }
+        ]
+      },
+      "containedInStructure": [
+        {
+          "type": "IfcRelContainedInSpatialStructure",
+          "ref": "7433f497-5f57-4b8e-ae85-d6821bd8ccef"
+        }
+      ]
+    },
+    {
+      "type": "IfcBuildingElementProxy",
+      "globalId": "dbce6c59-4d07-463f-be4d-bc4828dfaa13",
+      "name": "Backdrop 0",
+      "objectPlacement": {
+        "type": "IfcLocalPlacement",
+        "placementRelTo": {
+          "type": "IfcLocalPlacement",
+          "placementRelTo": {
+            "type": "IfcLocalPlacement",
+            "placementRelTo": {
+              "type": "IfcLocalPlacement",
+              "relativePlacement": {
+                "type": "IfcAxis2Placement3D",
+                "location": {
+                  "type": "IfcCartesianPoint",
+                  "coordinates": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ]
+                },
+                "axis": {
+                  "type": "IfcDirection",
+                  "directionRatios": [
+                    0.0,
+                    0.0,
+                    1.0
+                  ]
+                },
+                "refDirection": {
+                  "type": "IfcDirection",
+                  "directionRatios": [
+                    1.0,
+                    0.0,
+                    0.0
+                  ]
+                }
+              }
+            },
+            "relativePlacement": {
+              "type": "IfcAxis2Placement3D",
+              "location": {
+                "type": "IfcCartesianPoint",
+                "coordinates": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              "axis": {
+                "type": "IfcDirection",
+                "directionRatios": [
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              },
+              "refDirection": {
+                "type": "IfcDirection",
+                "directionRatios": [
+                  1.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          },
+          "relativePlacement": {
+            "type": "IfcAxis2Placement3D",
+            "location": {
+              "type": "IfcCartesianPoint",
+              "coordinates": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "axis": {
+              "type": "IfcDirection",
+              "directionRatios": [
+                0.0,
+                0.0,
+                1.0
+              ]
+            },
+            "refDirection": {
+              "type": "IfcDirection",
+              "directionRatios": [
+                1.0,
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        "relativePlacement": {
+          "type": "IfcAxis2Placement3D",
+          "location": {
+            "type": "IfcCartesianPoint",
+            "coordinates": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "axis": {
+            "type": "IfcDirection",
+            "directionRatios": [
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          "refDirection": {
+            "type": "IfcDirection",
+            "directionRatios": [
+              1.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      "representation": {
+        "type": "IfcProductDefinitionShape",
+        "representations": [
+          {
+            "type": "IfcShapeRepresentation",
+            "ref": "17373a00-720b-4348-ba42-004746114bcf"
+          }
+        ]
+      },
+      "containedInStructure": [
+        {
+          "type": "IfcRelContainedInSpatialStructure",
+          "ref": "7433f497-5f57-4b8e-ae85-d6821bd8ccef"
+        }
+      ]
+    },
+    {
+      "type": "IfcBuildingElementProxy",
+      "globalId": "860b1095-5790-41a9-9396-80995c979047",
+      "name": "Backdrop 1",
+      "objectPlacement": {
+        "type": "IfcLocalPlacement",
+        "placementRelTo": {
+          "type": "IfcLocalPlacement",
+          "placementRelTo": {
+            "type": "IfcLocalPlacement",
+            "placementRelTo": {
+              "type": "IfcLocalPlacement",
+              "relativePlacement": {
+                "type": "IfcAxis2Placement3D",
+                "location": {
+                  "type": "IfcCartesianPoint",
+                  "coordinates": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ]
+                },
+                "axis": {
+                  "type": "IfcDirection",
+                  "directionRatios": [
+                    0.0,
+                    0.0,
+                    1.0
+                  ]
+                },
+                "refDirection": {
+                  "type": "IfcDirection",
+                  "directionRatios": [
+                    1.0,
+                    0.0,
+                    0.0
+                  ]
+                }
+              }
+            },
+            "relativePlacement": {
+              "type": "IfcAxis2Placement3D",
+              "location": {
+                "type": "IfcCartesianPoint",
+                "coordinates": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              "axis": {
+                "type": "IfcDirection",
+                "directionRatios": [
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              },
+              "refDirection": {
+                "type": "IfcDirection",
+                "directionRatios": [
+                  1.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          },
+          "relativePlacement": {
+            "type": "IfcAxis2Placement3D",
+            "location": {
+              "type": "IfcCartesianPoint",
+              "coordinates": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "axis": {
+              "type": "IfcDirection",
+              "directionRatios": [
+                0.0,
+                0.0,
+                1.0
+              ]
+            },
+            "refDirection": {
+              "type": "IfcDirection",
+              "directionRatios": [
+                1.0,
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        "relativePlacement": {
+          "type": "IfcAxis2Placement3D",
+          "location": {
+            "type": "IfcCartesianPoint",
+            "coordinates": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "axis": {
+            "type": "IfcDirection",
+            "directionRatios": [
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          "refDirection": {
+            "type": "IfcDirection",
+            "directionRatios": [
+              1.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      "representation": {
+        "type": "IfcProductDefinitionShape",
+        "representations": [
+          {
+            "type": "IfcShapeRepresentation",
+            "ref": "aa3432e4-c53a-4ea9-88ff-5daf1de6ad92"
+          }
+        ]
+      },
+      "containedInStructure": [
+        {
+          "type": "IfcRelContainedInSpatialStructure",
+          "ref": "7433f497-5f57-4b8e-ae85-d6821bd8ccef"
+        }
+      ]
+    },
+    {
+      "type": "IfcBuildingElementProxy",
+      "globalId": "ea6b4c51-644a-484b-91e4-e64006361c58",
+      "name": "A material",
+      "objectPlacement": {
+        "type": "IfcLocalPlacement",
+        "placementRelTo": {
+          "type": "IfcLocalPlacement",
+          "placementRelTo": {
+            "type": "IfcLocalPlacement",
+            "placementRelTo": {
+              "type": "IfcLocalPlacement",
+              "relativePlacement": {
+                "type": "IfcAxis2Placement3D",
+                "location": {
+                  "type": "IfcCartesianPoint",
+                  "coordinates": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ]
+                },
+                "axis": {
+                  "type": "IfcDirection",
+                  "directionRatios": [
+                    0.0,
+                    0.0,
+                    1.0
+                  ]
+                },
+                "refDirection": {
+                  "type": "IfcDirection",
+                  "directionRatios": [
+                    1.0,
+                    0.0,
+                    0.0
+                  ]
+                }
+              }
+            },
+            "relativePlacement": {
+              "type": "IfcAxis2Placement3D",
+              "location": {
+                "type": "IfcCartesianPoint",
+                "coordinates": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              "axis": {
+                "type": "IfcDirection",
+                "directionRatios": [
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              },
+              "refDirection": {
+                "type": "IfcDirection",
+                "directionRatios": [
+                  1.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          },
+          "relativePlacement": {
+            "type": "IfcAxis2Placement3D",
+            "location": {
+              "type": "IfcCartesianPoint",
+              "coordinates": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "axis": {
+              "type": "IfcDirection",
+              "directionRatios": [
+                0.0,
+                0.0,
+                1.0
+              ]
+            },
+            "refDirection": {
+              "type": "IfcDirection",
+              "directionRatios": [
+                1.0,
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        "relativePlacement": {
+          "type": "IfcAxis2Placement3D",
+          "location": {
+            "type": "IfcCartesianPoint",
+            "coordinates": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "axis": {
+            "type": "IfcDirection",
+            "directionRatios": [
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          "refDirection": {
+            "type": "IfcDirection",
+            "directionRatios": [
+              1.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      "representation": {
+        "type": "IfcProductDefinitionShape",
+        "representations": [
+          {
+            "type": "IfcShapeRepresentation",
+            "ref": "1f7d6284-1704-4bfb-9f2b-8152f258ff8a"
+          }
+        ]
+      },
+      "hasAssociations": [
+        {
+          "type": "IfcRelAssociatesMaterial",
+          "ref": "67d459e3-55d1-4da1-8b19-ead6068d208d"
+        }
+      ],
+      "containedInStructure": [
+        {
+          "type": "IfcRelContainedInSpatialStructure",
+          "ref": "7433f497-5f57-4b8e-ae85-d6821bd8ccef"
+        }
+      ]
+    },
+    {
+      "type": "IfcBuildingElementProxy",
+      "globalId": "b55a0382-e30f-4698-b5cc-8fcc483731c8",
+      "name": "B item",
+      "objectPlacement": {
+        "type": "IfcLocalPlacement",
+        "placementRelTo": {
+          "type": "IfcLocalPlacement",
+          "placementRelTo": {
+            "type": "IfcLocalPlacement",
+            "placementRelTo": {
+              "type": "IfcLocalPlacement",
+              "relativePlacement": {
+                "type": "IfcAxis2Placement3D",
+                "location": {
+                  "type": "IfcCartesianPoint",
+                  "coordinates": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ]
+                },
+                "axis": {
+                  "type": "IfcDirection",
+                  "directionRatios": [
+                    0.0,
+                    0.0,
+                    1.0
+                  ]
+                },
+                "refDirection": {
+                  "type": "IfcDirection",
+                  "directionRatios": [
+                    1.0,
+                    0.0,
+                    0.0
+                  ]
+                }
+              }
+            },
+            "relativePlacement": {
+              "type": "IfcAxis2Placement3D",
+              "location": {
+                "type": "IfcCartesianPoint",
+                "coordinates": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              "axis": {
+                "type": "IfcDirection",
+                "directionRatios": [
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              },
+              "refDirection": {
+                "type": "IfcDirection",
+                "directionRatios": [
+                  1.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          },
+          "relativePlacement": {
+            "type": "IfcAxis2Placement3D",
+            "location": {
+              "type": "IfcCartesianPoint",
+              "coordinates": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "axis": {
+              "type": "IfcDirection",
+              "directionRatios": [
+                0.0,
+                0.0,
+                1.0
+              ]
+            },
+            "refDirection": {
+              "type": "IfcDirection",
+              "directionRatios": [
+                1.0,
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        "relativePlacement": {
+          "type": "IfcAxis2Placement3D",
+          "location": {
+            "type": "IfcCartesianPoint",
+            "coordinates": [
+              2.0,
+              0.0,
+              0.0
+            ]
+          },
+          "axis": {
+            "type": "IfcDirection",
+            "directionRatios": [
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          "refDirection": {
+            "type": "IfcDirection",
+            "directionRatios": [
+              1.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      "representation": {
+        "type": "IfcProductDefinitionShape",
+        "representations": [
+          {
+            "type": "IfcShapeRepresentation",
+            "ref": "d996ac9e-7234-4b56-99e0-985c9aaa2e8d"
+          }
+        ]
+      },
+      "containedInStructure": [
+        {
+          "type": "IfcRelContainedInSpatialStructure",
+          "ref": "7433f497-5f57-4b8e-ae85-d6821bd8ccef"
+        }
+      ]
+    },
+    {
+      "type": "IfcBuildingElementProxy",
+      "globalId": "c7e6af50-8c29-40da-b42b-53d606c1a345",
+      "name": "C item over material",
+      "objectPlacement": {
+        "type": "IfcLocalPlacement",
+        "placementRelTo": {
+          "type": "IfcLocalPlacement",
+          "placementRelTo": {
+            "type": "IfcLocalPlacement",
+            "placementRelTo": {
+              "type": "IfcLocalPlacement",
+              "relativePlacement": {
+                "type": "IfcAxis2Placement3D",
+                "location": {
+                  "type": "IfcCartesianPoint",
+                  "coordinates": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ]
+                },
+                "axis": {
+                  "type": "IfcDirection",
+                  "directionRatios": [
+                    0.0,
+                    0.0,
+                    1.0
+                  ]
+                },
+                "refDirection": {
+                  "type": "IfcDirection",
+                  "directionRatios": [
+                    1.0,
+                    0.0,
+                    0.0
+                  ]
+                }
+              }
+            },
+            "relativePlacement": {
+              "type": "IfcAxis2Placement3D",
+              "location": {
+                "type": "IfcCartesianPoint",
+                "coordinates": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              "axis": {
+                "type": "IfcDirection",
+                "directionRatios": [
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              },
+              "refDirection": {
+                "type": "IfcDirection",
+                "directionRatios": [
+                  1.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          },
+          "relativePlacement": {
+            "type": "IfcAxis2Placement3D",
+            "location": {
+              "type": "IfcCartesianPoint",
+              "coordinates": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "axis": {
+              "type": "IfcDirection",
+              "directionRatios": [
+                0.0,
+                0.0,
+                1.0
+              ]
+            },
+            "refDirection": {
+              "type": "IfcDirection",
+              "directionRatios": [
+                1.0,
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        "relativePlacement": {
+          "type": "IfcAxis2Placement3D",
+          "location": {
+            "type": "IfcCartesianPoint",
+            "coordinates": [
+              4.0,
+              0.0,
+              0.0
+            ]
+          },
+          "axis": {
+            "type": "IfcDirection",
+            "directionRatios": [
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          "refDirection": {
+            "type": "IfcDirection",
+            "directionRatios": [
+              1.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      "representation": {
+        "type": "IfcProductDefinitionShape",
+        "representations": [
+          {
+            "type": "IfcShapeRepresentation",
+            "ref": "b3a2efe4-7729-4887-bbe5-c1424090e701"
+          }
+        ]
+      },
+      "hasAssociations": [
+        {
+          "type": "IfcRelAssociatesMaterial",
+          "ref": "67d459e3-55d1-4da1-8b19-ead6068d208d"
+        }
+      ],
+      "containedInStructure": [
+        {
+          "type": "IfcRelContainedInSpatialStructure",
+          "ref": "7433f497-5f57-4b8e-ae85-d6821bd8ccef"
+        }
+      ]
+    },
+    {
+      "type": "IfcBuildingElementProxy",
+      "globalId": "251cbbf9-0258-4faa-8411-5f69f47f8beb",
+      "name": "D type material",
+      "objectPlacement": {
+        "type": "IfcLocalPlacement",
+        "placementRelTo": {
+          "type": "IfcLocalPlacement",
+          "placementRelTo": {
+            "type": "IfcLocalPlacement",
+            "placementRelTo": {
+              "type": "IfcLocalPlacement",
+              "relativePlacement": {
+                "type": "IfcAxis2Placement3D",
+                "location": {
+                  "type": "IfcCartesianPoint",
+                  "coordinates": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ]
+                },
+                "axis": {
+                  "type": "IfcDirection",
+                  "directionRatios": [
+                    0.0,
+                    0.0,
+                    1.0
+                  ]
+                },
+                "refDirection": {
+                  "type": "IfcDirection",
+                  "directionRatios": [
+                    1.0,
+                    0.0,
+                    0.0
+                  ]
+                }
+              }
+            },
+            "relativePlacement": {
+              "type": "IfcAxis2Placement3D",
+              "location": {
+                "type": "IfcCartesianPoint",
+                "coordinates": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              "axis": {
+                "type": "IfcDirection",
+                "directionRatios": [
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              },
+              "refDirection": {
+                "type": "IfcDirection",
+                "directionRatios": [
+                  1.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          },
+          "relativePlacement": {
+            "type": "IfcAxis2Placement3D",
+            "location": {
+              "type": "IfcCartesianPoint",
+              "coordinates": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "axis": {
+              "type": "IfcDirection",
+              "directionRatios": [
+                0.0,
+                0.0,
+                1.0
+              ]
+            },
+            "refDirection": {
+              "type": "IfcDirection",
+              "directionRatios": [
+                1.0,
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        "relativePlacement": {
+          "type": "IfcAxis2Placement3D",
+          "location": {
+            "type": "IfcCartesianPoint",
+            "coordinates": [
+              6.0,
+              0.0,
+              0.0
+            ]
+          },
+          "axis": {
+            "type": "IfcDirection",
+            "directionRatios": [
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          "refDirection": {
+            "type": "IfcDirection",
+            "directionRatios": [
+              1.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      "representation": {
+        "type": "IfcProductDefinitionShape",
+        "representations": [
+          {
+            "type": "IfcShapeRepresentation",
+            "ref": "b9f50ae9-26c3-49bb-b2ea-7ae4edb11577"
+          }
+        ]
+      },
+      "isTypedBy": [
+        {
+          "type": "IfcRelDefinesByType",
+          "ref": "c02927b0-b512-424e-83a1-95462baf0e6f"
+        }
+      ],
+      "containedInStructure": [
+        {
+          "type": "IfcRelContainedInSpatialStructure",
+          "ref": "7433f497-5f57-4b8e-ae85-d6821bd8ccef"
+        }
+      ]
+    },
+    {
+      "type": "IfcBuildingElementProxy",
+      "globalId": "4a6b337f-3bf8-48a5-baf2-9d921290ea05",
+      "name": "E layer set",
+      "objectPlacement": {
+        "type": "IfcLocalPlacement",
+        "placementRelTo": {
+          "type": "IfcLocalPlacement",
+          "placementRelTo": {
+            "type": "IfcLocalPlacement",
+            "placementRelTo": {
+              "type": "IfcLocalPlacement",
+              "relativePlacement": {
+                "type": "IfcAxis2Placement3D",
+                "location": {
+                  "type": "IfcCartesianPoint",
+                  "coordinates": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ]
+                },
+                "axis": {
+                  "type": "IfcDirection",
+                  "directionRatios": [
+                    0.0,
+                    0.0,
+                    1.0
+                  ]
+                },
+                "refDirection": {
+                  "type": "IfcDirection",
+                  "directionRatios": [
+                    1.0,
+                    0.0,
+                    0.0
+                  ]
+                }
+              }
+            },
+            "relativePlacement": {
+              "type": "IfcAxis2Placement3D",
+              "location": {
+                "type": "IfcCartesianPoint",
+                "coordinates": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              "axis": {
+                "type": "IfcDirection",
+                "directionRatios": [
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              },
+              "refDirection": {
+                "type": "IfcDirection",
+                "directionRatios": [
+                  1.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          },
+          "relativePlacement": {
+            "type": "IfcAxis2Placement3D",
+            "location": {
+              "type": "IfcCartesianPoint",
+              "coordinates": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "axis": {
+              "type": "IfcDirection",
+              "directionRatios": [
+                0.0,
+                0.0,
+                1.0
+              ]
+            },
+            "refDirection": {
+              "type": "IfcDirection",
+              "directionRatios": [
+                1.0,
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        "relativePlacement": {
+          "type": "IfcAxis2Placement3D",
+          "location": {
+            "type": "IfcCartesianPoint",
+            "coordinates": [
+              8.0,
+              0.0,
+              0.0
+            ]
+          },
+          "axis": {
+            "type": "IfcDirection",
+            "directionRatios": [
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          "refDirection": {
+            "type": "IfcDirection",
+            "directionRatios": [
+              1.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      "representation": {
+        "type": "IfcProductDefinitionShape",
+        "representations": [
+          {
+            "type": "IfcShapeRepresentation",
+            "ref": "e6bc79cb-2165-4528-aaf7-9d797f543688"
+          }
+        ]
+      },
+      "hasAssociations": [
+        {
+          "type": "IfcRelAssociatesMaterial",
+          "ref": "60617b5b-ccdf-4f15-91aa-0d3832e8c724"
+        }
+      ],
+      "containedInStructure": [
+        {
+          "type": "IfcRelContainedInSpatialStructure",
+          "ref": "7433f497-5f57-4b8e-ae85-d6821bd8ccef"
+        }
+      ]
+    },
+    {
+      "type": "IfcBuildingElementProxy",
+      "globalId": "97027273-036f-4976-bce4-471cf4a0e1a5",
+      "name": "F FreeCAD",
+      "objectPlacement": {
+        "type": "IfcLocalPlacement",
+        "placementRelTo": {
+          "type": "IfcLocalPlacement",
+          "placementRelTo": {
+            "type": "IfcLocalPlacement",
+            "placementRelTo": {
+              "type": "IfcLocalPlacement",
+              "relativePlacement": {
+                "type": "IfcAxis2Placement3D",
+                "location": {
+                  "type": "IfcCartesianPoint",
+                  "coordinates": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ]
+                },
+                "axis": {
+                  "type": "IfcDirection",
+                  "directionRatios": [
+                    0.0,
+                    0.0,
+                    1.0
+                  ]
+                },
+                "refDirection": {
+                  "type": "IfcDirection",
+                  "directionRatios": [
+                    1.0,
+                    0.0,
+                    0.0
+                  ]
+                }
+              }
+            },
+            "relativePlacement": {
+              "type": "IfcAxis2Placement3D",
+              "location": {
+                "type": "IfcCartesianPoint",
+                "coordinates": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              "axis": {
+                "type": "IfcDirection",
+                "directionRatios": [
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              },
+              "refDirection": {
+                "type": "IfcDirection",
+                "directionRatios": [
+                  1.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          },
+          "relativePlacement": {
+            "type": "IfcAxis2Placement3D",
+            "location": {
+              "type": "IfcCartesianPoint",
+              "coordinates": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "axis": {
+              "type": "IfcDirection",
+              "directionRatios": [
+                0.0,
+                0.0,
+                1.0
+              ]
+            },
+            "refDirection": {
+              "type": "IfcDirection",
+              "directionRatios": [
+                1.0,
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        "relativePlacement": {
+          "type": "IfcAxis2Placement3D",
+          "location": {
+            "type": "IfcCartesianPoint",
+            "coordinates": [
+              0.0,
+              0.0,
+              -1.8
+            ]
+          },
+          "axis": {
+            "type": "IfcDirection",
+            "directionRatios": [
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          "refDirection": {
+            "type": "IfcDirection",
+            "directionRatios": [
+              1.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      "representation": {
+        "type": "IfcProductDefinitionShape",
+        "representations": [
+          {
+            "type": "IfcShapeRepresentation",
+            "ref": "493a6296-eec1-4114-ac2c-646fdf3ba1aa"
+          }
+        ]
+      },
+      "containedInStructure": [
+        {
+          "type": "IfcRelContainedInSpatialStructure",
+          "ref": "7433f497-5f57-4b8e-ae85-d6821bd8ccef"
+        }
+      ]
+    },
+    {
+      "type": "IfcBuildingElementProxy",
+      "globalId": "06ceb42c-def3-4166-ad8b-01e945aac879",
+      "name": "G texture",
+      "objectPlacement": {
+        "type": "IfcLocalPlacement",
+        "placementRelTo": {
+          "type": "IfcLocalPlacement",
+          "placementRelTo": {
+            "type": "IfcLocalPlacement",
+            "placementRelTo": {
+              "type": "IfcLocalPlacement",
+              "relativePlacement": {
+                "type": "IfcAxis2Placement3D",
+                "location": {
+                  "type": "IfcCartesianPoint",
+                  "coordinates": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ]
+                },
+                "axis": {
+                  "type": "IfcDirection",
+                  "directionRatios": [
+                    0.0,
+                    0.0,
+                    1.0
+                  ]
+                },
+                "refDirection": {
+                  "type": "IfcDirection",
+                  "directionRatios": [
+                    1.0,
+                    0.0,
+                    0.0
+                  ]
+                }
+              }
+            },
+            "relativePlacement": {
+              "type": "IfcAxis2Placement3D",
+              "location": {
+                "type": "IfcCartesianPoint",
+                "coordinates": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              "axis": {
+                "type": "IfcDirection",
+                "directionRatios": [
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              },
+              "refDirection": {
+                "type": "IfcDirection",
+                "directionRatios": [
+                  1.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          },
+          "relativePlacement": {
+            "type": "IfcAxis2Placement3D",
+            "location": {
+              "type": "IfcCartesianPoint",
+              "coordinates": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "axis": {
+              "type": "IfcDirection",
+              "directionRatios": [
+                0.0,
+                0.0,
+                1.0
+              ]
+            },
+            "refDirection": {
+              "type": "IfcDirection",
+              "directionRatios": [
+                1.0,
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        "relativePlacement": {
+          "type": "IfcAxis2Placement3D",
+          "location": {
+            "type": "IfcCartesianPoint",
+            "coordinates": [
+              2.0,
+              0.0,
+              -1.8
+            ]
+          },
+          "axis": {
+            "type": "IfcDirection",
+            "directionRatios": [
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          "refDirection": {
+            "type": "IfcDirection",
+            "directionRatios": [
+              1.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      "representation": {
+        "type": "IfcProductDefinitionShape",
+        "representations": [
+          {
+            "type": "IfcShapeRepresentation",
+            "ref": "aa6d87fc-292e-42ff-8d44-7d0e47f4f49c"
+          }
+        ]
+      },
+      "hasAssociations": [
+        {
+          "type": "IfcRelAssociatesMaterial",
+          "ref": "ec844e32-155d-4214-840d-628deb9e246c"
+        }
+      ],
+      "containedInStructure": [
+        {
+          "type": "IfcRelContainedInSpatialStructure",
+          "ref": "7433f497-5f57-4b8e-ae85-d6821bd8ccef"
+        }
+      ]
+    },
+    {
+      "type": "IfcBuildingElementProxy",
+      "globalId": "3f3ee461-345f-4810-924b-bfeb9e64e690",
+      "name": "H texture transparent",
+      "objectPlacement": {
+        "type": "IfcLocalPlacement",
+        "placementRelTo": {
+          "type": "IfcLocalPlacement",
+          "placementRelTo": {
+            "type": "IfcLocalPlacement",
+            "placementRelTo": {
+              "type": "IfcLocalPlacement",
+              "relativePlacement": {
+                "type": "IfcAxis2Placement3D",
+                "location": {
+                  "type": "IfcCartesianPoint",
+                  "coordinates": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ]
+                },
+                "axis": {
+                  "type": "IfcDirection",
+                  "directionRatios": [
+                    0.0,
+                    0.0,
+                    1.0
+                  ]
+                },
+                "refDirection": {
+                  "type": "IfcDirection",
+                  "directionRatios": [
+                    1.0,
+                    0.0,
+                    0.0
+                  ]
+                }
+              }
+            },
+            "relativePlacement": {
+              "type": "IfcAxis2Placement3D",
+              "location": {
+                "type": "IfcCartesianPoint",
+                "coordinates": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              "axis": {
+                "type": "IfcDirection",
+                "directionRatios": [
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              },
+              "refDirection": {
+                "type": "IfcDirection",
+                "directionRatios": [
+                  1.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          },
+          "relativePlacement": {
+            "type": "IfcAxis2Placement3D",
+            "location": {
+              "type": "IfcCartesianPoint",
+              "coordinates": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "axis": {
+              "type": "IfcDirection",
+              "directionRatios": [
+                0.0,
+                0.0,
+                1.0
+              ]
+            },
+            "refDirection": {
+              "type": "IfcDirection",
+              "directionRatios": [
+                1.0,
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        "relativePlacement": {
+          "type": "IfcAxis2Placement3D",
+          "location": {
+            "type": "IfcCartesianPoint",
+            "coordinates": [
+              4.0,
+              0.0,
+              -1.8
+            ]
+          },
+          "axis": {
+            "type": "IfcDirection",
+            "directionRatios": [
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          "refDirection": {
+            "type": "IfcDirection",
+            "directionRatios": [
+              1.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      "representation": {
+        "type": "IfcProductDefinitionShape",
+        "representations": [
+          {
+            "type": "IfcShapeRepresentation",
+            "ref": "af3fd98d-a18a-4a07-9d3f-7f225b6943e3"
+          }
+        ]
+      },
+      "hasAssociations": [
+        {
+          "type": "IfcRelAssociatesMaterial",
+          "ref": "abdbd571-21a3-4c43-ad24-0d2eaaecd1cb"
+        }
+      ],
+      "containedInStructure": [
+        {
+          "type": "IfcRelContainedInSpatialStructure",
+          "ref": "7433f497-5f57-4b8e-ae85-d6821bd8ccef"
+        }
+      ]
+    },
+    {
+      "type": "IfcWindow",
+      "globalId": "60d7c966-d552-405c-94d2-070f6e94fbc9",
+      "name": "I window",
+      "objectPlacement": {
+        "type": "IfcLocalPlacement",
+        "placementRelTo": {
+          "type": "IfcLocalPlacement",
+          "placementRelTo": {
+            "type": "IfcLocalPlacement",
+            "placementRelTo": {
+              "type": "IfcLocalPlacement",
+              "relativePlacement": {
+                "type": "IfcAxis2Placement3D",
+                "location": {
+                  "type": "IfcCartesianPoint",
+                  "coordinates": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ]
+                },
+                "axis": {
+                  "type": "IfcDirection",
+                  "directionRatios": [
+                    0.0,
+                    0.0,
+                    1.0
+                  ]
+                },
+                "refDirection": {
+                  "type": "IfcDirection",
+                  "directionRatios": [
+                    1.0,
+                    0.0,
+                    0.0
+                  ]
+                }
+              }
+            },
+            "relativePlacement": {
+              "type": "IfcAxis2Placement3D",
+              "location": {
+                "type": "IfcCartesianPoint",
+                "coordinates": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              "axis": {
+                "type": "IfcDirection",
+                "directionRatios": [
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              },
+              "refDirection": {
+                "type": "IfcDirection",
+                "directionRatios": [
+                  1.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          },
+          "relativePlacement": {
+            "type": "IfcAxis2Placement3D",
+            "location": {
+              "type": "IfcCartesianPoint",
+              "coordinates": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "axis": {
+              "type": "IfcDirection",
+              "directionRatios": [
+                0.0,
+                0.0,
+                1.0
+              ]
+            },
+            "refDirection": {
+              "type": "IfcDirection",
+              "directionRatios": [
+                1.0,
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        "relativePlacement": {
+          "type": "IfcAxis2Placement3D",
+          "location": {
+            "type": "IfcCartesianPoint",
+            "coordinates": [
+              6.0,
+              0.0,
+              -1.8
+            ]
+          },
+          "axis": {
+            "type": "IfcDirection",
+            "directionRatios": [
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          "refDirection": {
+            "type": "IfcDirection",
+            "directionRatios": [
+              1.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      "representation": {
+        "type": "IfcProductDefinitionShape",
+        "representations": [
+          {
+            "type": "IfcShapeRepresentation",
+            "ref": "3f05cb71-1705-4e2e-9efc-2b8e2d950ff0"
+          }
+        ]
+      },
+      "overallHeight": 1.0,
+      "overallWidth": 1.0,
+      "hasAssociations": [
+        {
+          "type": "IfcRelAssociatesMaterial",
+          "ref": "04f9b1dd-e3ef-49bc-8591-7bd3a77fbe2f"
+        }
+      ],
+      "containedInStructure": [
+        {
+          "type": "IfcRelContainedInSpatialStructure",
+          "ref": "7433f497-5f57-4b8e-ae85-d6821bd8ccef"
+        }
+      ]
+    },
+    {
+      "type": "IfcBuilding",
+      "globalId": "bb43253f-7f90-437c-b3f9-98886f1647d5",
+      "name": "Building",
+      "objectPlacement": {
+        "type": "IfcLocalPlacement",
+        "placementRelTo": {
+          "type": "IfcLocalPlacement",
+          "relativePlacement": {
+            "type": "IfcAxis2Placement3D",
+            "location": {
+              "type": "IfcCartesianPoint",
+              "coordinates": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "axis": {
+              "type": "IfcDirection",
+              "directionRatios": [
+                0.0,
+                0.0,
+                1.0
+              ]
+            },
+            "refDirection": {
+              "type": "IfcDirection",
+              "directionRatios": [
+                1.0,
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        "relativePlacement": {
+          "type": "IfcAxis2Placement3D",
+          "location": {
+            "type": "IfcCartesianPoint",
+            "coordinates": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "axis": {
+            "type": "IfcDirection",
+            "directionRatios": [
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          "refDirection": {
+            "type": "IfcDirection",
+            "directionRatios": [
+              1.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      "isDecomposedBy": [
+        {
+          "type": "IfcRelAggregates",
+          "ref": "86a756bf-1b0b-4b4f-a76e-d63279bec18d"
+        }
+      ],
+      "decomposes": [
+        {
+          "type": "IfcRelAggregates",
+          "ref": "5e562abb-8ef2-4a91-a9a2-3fd7b089f8ab"
+        }
+      ]
+    },
+    {
+      "type": "IfcBuildingStorey",
+      "globalId": "c630eaef-ca38-4695-8ddc-d80aced1e09c",
+      "name": "Storey",
+      "objectPlacement": {
+        "type": "IfcLocalPlacement",
+        "placementRelTo": {
+          "type": "IfcLocalPlacement",
+          "placementRelTo": {
+            "type": "IfcLocalPlacement",
+            "relativePlacement": {
+              "type": "IfcAxis2Placement3D",
+              "location": {
+                "type": "IfcCartesianPoint",
+                "coordinates": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              "axis": {
+                "type": "IfcDirection",
+                "directionRatios": [
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              },
+              "refDirection": {
+                "type": "IfcDirection",
+                "directionRatios": [
+                  1.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          },
+          "relativePlacement": {
+            "type": "IfcAxis2Placement3D",
+            "location": {
+              "type": "IfcCartesianPoint",
+              "coordinates": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "axis": {
+              "type": "IfcDirection",
+              "directionRatios": [
+                0.0,
+                0.0,
+                1.0
+              ]
+            },
+            "refDirection": {
+              "type": "IfcDirection",
+              "directionRatios": [
+                1.0,
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        "relativePlacement": {
+          "type": "IfcAxis2Placement3D",
+          "location": {
+            "type": "IfcCartesianPoint",
+            "coordinates": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "axis": {
+            "type": "IfcDirection",
+            "directionRatios": [
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          "refDirection": {
+            "type": "IfcDirection",
+            "directionRatios": [
+              1.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      "decomposes": [
+        {
+          "type": "IfcRelAggregates",
+          "ref": "86a756bf-1b0b-4b4f-a76e-d63279bec18d"
+        }
+      ],
+      "containsElements": [
+        {
+          "type": "IfcRelContainedInSpatialStructure",
+          "ref": "7433f497-5f57-4b8e-ae85-d6821bd8ccef"
+        }
+      ]
+    },
+    {
+      "type": "IfcSite",
+      "globalId": "a498a20e-3be0-46e8-bf0f-b66574b302e3",
+      "name": "Site",
+      "objectPlacement": {
+        "type": "IfcLocalPlacement",
+        "relativePlacement": {
+          "type": "IfcAxis2Placement3D",
+          "location": {
+            "type": "IfcCartesianPoint",
+            "coordinates": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "axis": {
+            "type": "IfcDirection",
+            "directionRatios": [
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          "refDirection": {
+            "type": "IfcDirection",
+            "directionRatios": [
+              1.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      "isDecomposedBy": [
+        {
+          "type": "IfcRelAggregates",
+          "ref": "5e562abb-8ef2-4a91-a9a2-3fd7b089f8ab"
+        }
+      ],
+      "decomposes": [
+        {
+          "type": "IfcRelAggregates",
+          "ref": "d26cfe26-564d-46a7-916d-8d02eae9663b"
+        }
+      ]
+    },
+    {
+      "type": "IfcBuildingElementProxyType",
+      "globalId": "57ffc951-cf0e-4e76-a389-91c1a13e3bd3",
+      "name": "Wooden Type",
+      "predefinedType": "NOTDEFINED",
+      "hasAssociations": [
+        {
+          "type": "IfcRelAssociatesMaterial",
+          "ref": "67d459e3-55d1-4da1-8b19-ead6068d208d"
+        }
+      ],
+      "types": [
+        {
+          "type": "IfcRelDefinesByType",
+          "ref": "c02927b0-b512-424e-83a1-95462baf0e6f"
+        }
+      ]
+    },
+    {
+      "type": "IfcShapeRepresentation",
+      "contextOfItems": {
+        "type": "IfcGeometricRepresentationSubContext",
+        "ref": "7e63dcee-4f74-41ec-807f-f6a569cc4348"
+      },
+      "representationIdentifier": "Body",
+      "representationType": "SweptSolid",
+      "items": [
+        {
+          "type": "IfcExtrudedAreaSolid",
+          "sweptArea": {
+            "type": "IfcRectangleProfileDef",
+            "profileType": "AREA",
+            "xDim": 10.0,
+            "yDim": 0.09999999999999998
+          },
+          "position": {
+            "type": "IfcAxis2Placement3D",
+            "location": {
+              "type": "IfcCartesianPoint",
+              "coordinates": [
+                4.5,
+                0.55,
+                0.4
+              ]
+            }
+          },
+          "extrudedDirection": {
+            "type": "IfcDirection",
+            "directionRatios": [
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          "depth": 0.19999999999999996,
+          "styledByItem": [
+            {
+              "type": "IfcStyledItem",
+              "styles": [
+                {
+                  "type": "IfcSurfaceStyle",
+                  "name": "Backdrop",
+                  "side": "BOTH",
+                  "styles": [
+                    {
+                      "type": "IfcSurfaceStyleShading",
+                      "surfaceColour": {
+                        "type": "IfcColourRgb",
+                        "red": 0.9,
+                        "green": 0.9,
+                        "blue": 0.9
+                      },
+                      "transparency": 0.0
+                    }
+                  ]
+                }
+              ],
+              "name": "Backdrop"
+            }
+          ]
+        }
+      ],
+      "ofProductRepresentation": [
+        {
+          "type": "IfcProductDefinitionShape",
+          "representations": [
+            {
+              "type": "IfcShapeRepresentation",
+              "ref": "17373a00-720b-4348-ba42-004746114bcf"
+            }
+          ]
+        }
+      ],
+      "globalId": "17373a00-720b-4348-ba42-004746114bcf"
+    },
+    {
+      "type": "IfcShapeRepresentation",
+      "contextOfItems": {
+        "type": "IfcGeometricRepresentationSubContext",
+        "ref": "7e63dcee-4f74-41ec-807f-f6a569cc4348"
+      },
+      "representationIdentifier": "Body",
+      "representationType": "SweptSolid",
+      "items": [
+        {
+          "type": "IfcExtrudedAreaSolid",
+          "sweptArea": {
+            "type": "IfcRectangleProfileDef",
+            "profileType": "AREA",
+            "xDim": 10.0,
+            "yDim": 0.09999999999999998
+          },
+          "position": {
+            "type": "IfcAxis2Placement3D",
+            "location": {
+              "type": "IfcCartesianPoint",
+              "coordinates": [
+                4.5,
+                0.55,
+                -1.4
+              ]
+            }
+          },
+          "extrudedDirection": {
+            "type": "IfcDirection",
+            "directionRatios": [
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          "depth": 0.19999999999999973,
+          "styledByItem": [
+            {
+              "type": "IfcStyledItem",
+              "styles": [
+                {
+                  "type": "IfcSurfaceStyle",
+                  "name": "Backdrop",
+                  "side": "BOTH",
+                  "styles": [
+                    {
+                      "type": "IfcSurfaceStyleShading",
+                      "surfaceColour": {
+                        "type": "IfcColourRgb",
+                        "red": 0.9,
+                        "green": 0.9,
+                        "blue": 0.9
+                      },
+                      "transparency": 0.0
+                    }
+                  ]
+                }
+              ],
+              "name": "Backdrop"
+            }
+          ]
+        }
+      ],
+      "ofProductRepresentation": [
+        {
+          "type": "IfcProductDefinitionShape",
+          "representations": [
+            {
+              "type": "IfcShapeRepresentation",
+              "ref": "aa3432e4-c53a-4ea9-88ff-5daf1de6ad92"
+            }
+          ]
+        }
+      ],
+      "globalId": "aa3432e4-c53a-4ea9-88ff-5daf1de6ad92"
+    },
+    {
+      "type": "IfcShapeRepresentation",
+      "contextOfItems": {
+        "type": "IfcGeometricRepresentationSubContext",
+        "ref": "16c0ef80-3d5d-44b3-b898-885a6e1beee9"
+      },
+      "representationIdentifier": "Annotation",
+      "representationType": "Annotation2D",
+      "items": [
+        {
+          "type": "IfcTextLiteral",
+          "literal": "A: material",
+          "placement": {
+            "type": "IfcAxis2Placement3D",
+            "location": {
+              "type": "IfcCartesianPoint",
+              "coordinates": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "axis": {
+              "type": "IfcDirection",
+              "directionRatios": [
+                0.0,
+                -1.0,
+                0.0
+              ]
+            },
+            "refDirection": {
+              "type": "IfcDirection",
+              "directionRatios": [
+                1.0,
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "path": "RIGHT",
+          "styledByItem": [
+            {
+              "type": "IfcStyledItem",
+              "styles": [
+                {
+                  "type": "IfcTextStyle",
+                  "name": "Label",
+                  "textFontStyle": {
+                    "type": "IfcTextStyleFontModel",
+                    "name": "Label",
+                    "fontFamily": [
+                      "sans-serif"
+                    ],
+                    "fontSize": {
+                      "type": "IfcPositiveLengthMeasure",
+                      "value": 0.12
+                    }
+                  },
+                  "modelOrDraughting": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "ofProductRepresentation": [
+        {
+          "type": "IfcProductDefinitionShape",
+          "representations": [
+            {
+              "type": "IfcShapeRepresentation",
+              "ref": "4f02cb79-6a52-4460-a596-2bb602156519"
+            }
+          ]
+        }
+      ],
+      "globalId": "4f02cb79-6a52-4460-a596-2bb602156519"
+    },
+    {
+      "type": "IfcShapeRepresentation",
+      "contextOfItems": {
+        "type": "IfcGeometricRepresentationSubContext",
+        "ref": "7e63dcee-4f74-41ec-807f-f6a569cc4348"
+      },
+      "representationIdentifier": "Body",
+      "representationType": "SweptSolid",
+      "items": [
+        {
+          "type": "IfcExtrudedAreaSolid",
+          "sweptArea": {
+            "type": "IfcRectangleProfileDef",
+            "profileType": "AREA",
+            "xDim": 1.0,
+            "yDim": 0.2
+          },
+          "position": {
+            "type": "IfcAxis2Placement3D",
+            "location": {
+              "type": "IfcCartesianPoint",
+              "coordinates": [
+                0.5,
+                0.1,
+                0.0
+              ]
+            }
+          },
+          "extrudedDirection": {
+            "type": "IfcDirection",
+            "directionRatios": [
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          "depth": 1.0
+        }
+      ],
+      "ofProductRepresentation": [
+        {
+          "type": "IfcProductDefinitionShape",
+          "representations": [
+            {
+              "type": "IfcShapeRepresentation",
+              "ref": "1f7d6284-1704-4bfb-9f2b-8152f258ff8a"
+            }
+          ]
+        }
+      ],
+      "globalId": "1f7d6284-1704-4bfb-9f2b-8152f258ff8a"
+    },
+    {
+      "type": "IfcShapeRepresentation",
+      "contextOfItems": {
+        "type": "IfcGeometricRepresentationSubContext",
+        "ref": "16c0ef80-3d5d-44b3-b898-885a6e1beee9"
+      },
+      "representationIdentifier": "Annotation",
+      "representationType": "Annotation2D",
+      "items": [
+        {
+          "type": "IfcTextLiteral",
+          "literal": "B: item",
+          "placement": {
+            "type": "IfcAxis2Placement3D",
+            "location": {
+              "type": "IfcCartesianPoint",
+              "coordinates": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "axis": {
+              "type": "IfcDirection",
+              "directionRatios": [
+                0.0,
+                -1.0,
+                0.0
+              ]
+            },
+            "refDirection": {
+              "type": "IfcDirection",
+              "directionRatios": [
+                1.0,
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "path": "RIGHT",
+          "styledByItem": [
+            {
+              "type": "IfcStyledItem",
+              "styles": [
+                {
+                  "type": "IfcTextStyle",
+                  "name": "Label",
+                  "textFontStyle": {
+                    "type": "IfcTextStyleFontModel",
+                    "name": "Label",
+                    "fontFamily": [
+                      "sans-serif"
+                    ],
+                    "fontSize": {
+                      "type": "IfcPositiveLengthMeasure",
+                      "value": 0.12
+                    }
+                  },
+                  "modelOrDraughting": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "ofProductRepresentation": [
+        {
+          "type": "IfcProductDefinitionShape",
+          "representations": [
+            {
+              "type": "IfcShapeRepresentation",
+              "ref": "79f6af2b-b3a0-4360-b4ec-153c818b6b56"
+            }
+          ]
+        }
+      ],
+      "globalId": "79f6af2b-b3a0-4360-b4ec-153c818b6b56"
+    },
+    {
+      "type": "IfcShapeRepresentation",
+      "contextOfItems": {
+        "type": "IfcGeometricRepresentationSubContext",
+        "ref": "7e63dcee-4f74-41ec-807f-f6a569cc4348"
+      },
+      "representationIdentifier": "Body",
+      "representationType": "SweptSolid",
+      "items": [
+        {
+          "type": "IfcExtrudedAreaSolid",
+          "sweptArea": {
+            "type": "IfcRectangleProfileDef",
+            "profileType": "AREA",
+            "xDim": 1.0,
+            "yDim": 0.2
+          },
+          "position": {
+            "type": "IfcAxis2Placement3D",
+            "location": {
+              "type": "IfcCartesianPoint",
+              "coordinates": [
+                0.5,
+                0.1,
+                0.0
+              ]
+            }
+          },
+          "extrudedDirection": {
+            "type": "IfcDirection",
+            "directionRatios": [
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          "depth": 1.0,
+          "styledByItem": [
+            {
+              "type": "IfcStyledItem",
+              "styles": [
+                {
+                  "type": "IfcSurfaceStyle",
+                  "name": "Glass",
+                  "side": "BOTH",
+                  "styles": [
+                    {
+                      "type": "IfcSurfaceStyleShading",
+                      "surfaceColour": {
+                        "type": "IfcColourRgb",
+                        "red": 0.3,
+                        "green": 0.5,
+                        "blue": 0.9
+                      },
+                      "transparency": 0.6
+                    }
+                  ]
+                }
+              ],
+              "name": "Glass"
+            }
+          ]
+        }
+      ],
+      "ofProductRepresentation": [
+        {
+          "type": "IfcProductDefinitionShape",
+          "representations": [
+            {
+              "type": "IfcShapeRepresentation",
+              "ref": "d996ac9e-7234-4b56-99e0-985c9aaa2e8d"
+            }
+          ]
+        }
+      ],
+      "globalId": "d996ac9e-7234-4b56-99e0-985c9aaa2e8d"
+    },
+    {
+      "type": "IfcShapeRepresentation",
+      "contextOfItems": {
+        "type": "IfcGeometricRepresentationSubContext",
+        "ref": "16c0ef80-3d5d-44b3-b898-885a6e1beee9"
+      },
+      "representationIdentifier": "Annotation",
+      "representationType": "Annotation2D",
+      "items": [
+        {
+          "type": "IfcTextLiteral",
+          "literal": "C: item > material",
+          "placement": {
+            "type": "IfcAxis2Placement3D",
+            "location": {
+              "type": "IfcCartesianPoint",
+              "coordinates": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "axis": {
+              "type": "IfcDirection",
+              "directionRatios": [
+                0.0,
+                -1.0,
+                0.0
+              ]
+            },
+            "refDirection": {
+              "type": "IfcDirection",
+              "directionRatios": [
+                1.0,
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "path": "RIGHT",
+          "styledByItem": [
+            {
+              "type": "IfcStyledItem",
+              "styles": [
+                {
+                  "type": "IfcTextStyle",
+                  "name": "Label",
+                  "textFontStyle": {
+                    "type": "IfcTextStyleFontModel",
+                    "name": "Label",
+                    "fontFamily": [
+                      "sans-serif"
+                    ],
+                    "fontSize": {
+                      "type": "IfcPositiveLengthMeasure",
+                      "value": 0.12
+                    }
+                  },
+                  "modelOrDraughting": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "ofProductRepresentation": [
+        {
+          "type": "IfcProductDefinitionShape",
+          "representations": [
+            {
+              "type": "IfcShapeRepresentation",
+              "ref": "6f45c1f6-7561-4ef7-abef-2698a9daa16e"
+            }
+          ]
+        }
+      ],
+      "globalId": "6f45c1f6-7561-4ef7-abef-2698a9daa16e"
+    },
+    {
+      "type": "IfcShapeRepresentation",
+      "contextOfItems": {
+        "type": "IfcGeometricRepresentationSubContext",
+        "ref": "7e63dcee-4f74-41ec-807f-f6a569cc4348"
+      },
+      "representationIdentifier": "Body",
+      "representationType": "SweptSolid",
+      "items": [
+        {
+          "type": "IfcExtrudedAreaSolid",
+          "sweptArea": {
+            "type": "IfcRectangleProfileDef",
+            "profileType": "AREA",
+            "xDim": 1.0,
+            "yDim": 0.2
+          },
+          "position": {
+            "type": "IfcAxis2Placement3D",
+            "location": {
+              "type": "IfcCartesianPoint",
+              "coordinates": [
+                0.5,
+                0.1,
+                0.0
+              ]
+            }
+          },
+          "extrudedDirection": {
+            "type": "IfcDirection",
+            "directionRatios": [
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          "depth": 1.0,
+          "styledByItem": [
+            {
+              "type": "IfcStyledItem",
+              "styles": [
+                {
+                  "type": "IfcSurfaceStyle",
+                  "name": "Glass",
+                  "side": "BOTH",
+                  "styles": [
+                    {
+                      "type": "IfcSurfaceStyleShading",
+                      "surfaceColour": {
+                        "type": "IfcColourRgb",
+                        "red": 0.3,
+                        "green": 0.5,
+                        "blue": 0.9
+                      },
+                      "transparency": 0.6
+                    }
+                  ]
+                }
+              ],
+              "name": "Glass"
+            }
+          ]
+        }
+      ],
+      "ofProductRepresentation": [
+        {
+          "type": "IfcProductDefinitionShape",
+          "representations": [
+            {
+              "type": "IfcShapeRepresentation",
+              "ref": "b3a2efe4-7729-4887-bbe5-c1424090e701"
+            }
+          ]
+        }
+      ],
+      "globalId": "b3a2efe4-7729-4887-bbe5-c1424090e701"
+    },
+    {
+      "type": "IfcShapeRepresentation",
+      "contextOfItems": {
+        "type": "IfcGeometricRepresentationSubContext",
+        "ref": "16c0ef80-3d5d-44b3-b898-885a6e1beee9"
+      },
+      "representationIdentifier": "Annotation",
+      "representationType": "Annotation2D",
+      "items": [
+        {
+          "type": "IfcTextLiteral",
+          "literal": "D: type material",
+          "placement": {
+            "type": "IfcAxis2Placement3D",
+            "location": {
+              "type": "IfcCartesianPoint",
+              "coordinates": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "axis": {
+              "type": "IfcDirection",
+              "directionRatios": [
+                0.0,
+                -1.0,
+                0.0
+              ]
+            },
+            "refDirection": {
+              "type": "IfcDirection",
+              "directionRatios": [
+                1.0,
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "path": "RIGHT",
+          "styledByItem": [
+            {
+              "type": "IfcStyledItem",
+              "styles": [
+                {
+                  "type": "IfcTextStyle",
+                  "name": "Label",
+                  "textFontStyle": {
+                    "type": "IfcTextStyleFontModel",
+                    "name": "Label",
+                    "fontFamily": [
+                      "sans-serif"
+                    ],
+                    "fontSize": {
+                      "type": "IfcPositiveLengthMeasure",
+                      "value": 0.12
+                    }
+                  },
+                  "modelOrDraughting": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "ofProductRepresentation": [
+        {
+          "type": "IfcProductDefinitionShape",
+          "representations": [
+            {
+              "type": "IfcShapeRepresentation",
+              "ref": "aef207d7-4b17-46e0-a7b3-be47d428b61f"
+            }
+          ]
+        }
+      ],
+      "globalId": "aef207d7-4b17-46e0-a7b3-be47d428b61f"
+    },
+    {
+      "type": "IfcShapeRepresentation",
+      "contextOfItems": {
+        "type": "IfcGeometricRepresentationSubContext",
+        "ref": "7e63dcee-4f74-41ec-807f-f6a569cc4348"
+      },
+      "representationIdentifier": "Body",
+      "representationType": "SweptSolid",
+      "items": [
+        {
+          "type": "IfcExtrudedAreaSolid",
+          "sweptArea": {
+            "type": "IfcRectangleProfileDef",
+            "profileType": "AREA",
+            "xDim": 1.0,
+            "yDim": 0.2
+          },
+          "position": {
+            "type": "IfcAxis2Placement3D",
+            "location": {
+              "type": "IfcCartesianPoint",
+              "coordinates": [
+                0.5,
+                0.1,
+                0.0
+              ]
+            }
+          },
+          "extrudedDirection": {
+            "type": "IfcDirection",
+            "directionRatios": [
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          "depth": 1.0
+        }
+      ],
+      "ofProductRepresentation": [
+        {
+          "type": "IfcProductDefinitionShape",
+          "representations": [
+            {
+              "type": "IfcShapeRepresentation",
+              "ref": "b9f50ae9-26c3-49bb-b2ea-7ae4edb11577"
+            }
+          ]
+        }
+      ],
+      "globalId": "b9f50ae9-26c3-49bb-b2ea-7ae4edb11577"
+    },
+    {
+      "type": "IfcShapeRepresentation",
+      "contextOfItems": {
+        "type": "IfcGeometricRepresentationSubContext",
+        "ref": "16c0ef80-3d5d-44b3-b898-885a6e1beee9"
+      },
+      "representationIdentifier": "Annotation",
+      "representationType": "Annotation2D",
+      "items": [
+        {
+          "type": "IfcTextLiteral",
+          "literal": "E: layer set",
+          "placement": {
+            "type": "IfcAxis2Placement3D",
+            "location": {
+              "type": "IfcCartesianPoint",
+              "coordinates": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "axis": {
+              "type": "IfcDirection",
+              "directionRatios": [
+                0.0,
+                -1.0,
+                0.0
+              ]
+            },
+            "refDirection": {
+              "type": "IfcDirection",
+              "directionRatios": [
+                1.0,
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "path": "RIGHT",
+          "styledByItem": [
+            {
+              "type": "IfcStyledItem",
+              "styles": [
+                {
+                  "type": "IfcTextStyle",
+                  "name": "Label",
+                  "textFontStyle": {
+                    "type": "IfcTextStyleFontModel",
+                    "name": "Label",
+                    "fontFamily": [
+                      "sans-serif"
+                    ],
+                    "fontSize": {
+                      "type": "IfcPositiveLengthMeasure",
+                      "value": 0.12
+                    }
+                  },
+                  "modelOrDraughting": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "ofProductRepresentation": [
+        {
+          "type": "IfcProductDefinitionShape",
+          "representations": [
+            {
+              "type": "IfcShapeRepresentation",
+              "ref": "866bbb9f-b237-4ed3-8481-27301c360ec8"
+            }
+          ]
+        }
+      ],
+      "globalId": "866bbb9f-b237-4ed3-8481-27301c360ec8"
+    },
+    {
+      "type": "IfcShapeRepresentation",
+      "contextOfItems": {
+        "type": "IfcGeometricRepresentationSubContext",
+        "ref": "7e63dcee-4f74-41ec-807f-f6a569cc4348"
+      },
+      "representationIdentifier": "Body",
+      "representationType": "SweptSolid",
+      "items": [
+        {
+          "type": "IfcExtrudedAreaSolid",
+          "sweptArea": {
+            "type": "IfcRectangleProfileDef",
+            "profileType": "AREA",
+            "xDim": 1.0,
+            "yDim": 0.2
+          },
+          "position": {
+            "type": "IfcAxis2Placement3D",
+            "location": {
+              "type": "IfcCartesianPoint",
+              "coordinates": [
+                0.5,
+                0.1,
+                0.0
+              ]
+            }
+          },
+          "extrudedDirection": {
+            "type": "IfcDirection",
+            "directionRatios": [
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          "depth": 1.0
+        }
+      ],
+      "ofProductRepresentation": [
+        {
+          "type": "IfcProductDefinitionShape",
+          "representations": [
+            {
+              "type": "IfcShapeRepresentation",
+              "ref": "e6bc79cb-2165-4528-aaf7-9d797f543688"
+            }
+          ]
+        }
+      ],
+      "globalId": "e6bc79cb-2165-4528-aaf7-9d797f543688"
+    },
+    {
+      "type": "IfcShapeRepresentation",
+      "contextOfItems": {
+        "type": "IfcGeometricRepresentationSubContext",
+        "ref": "16c0ef80-3d5d-44b3-b898-885a6e1beee9"
+      },
+      "representationIdentifier": "Annotation",
+      "representationType": "Annotation2D",
+      "items": [
+        {
+          "type": "IfcTextLiteral",
+          "literal": "F: FreeCAD style",
+          "placement": {
+            "type": "IfcAxis2Placement3D",
+            "location": {
+              "type": "IfcCartesianPoint",
+              "coordinates": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "axis": {
+              "type": "IfcDirection",
+              "directionRatios": [
+                0.0,
+                -1.0,
+                0.0
+              ]
+            },
+            "refDirection": {
+              "type": "IfcDirection",
+              "directionRatios": [
+                1.0,
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "path": "RIGHT",
+          "styledByItem": [
+            {
+              "type": "IfcStyledItem",
+              "styles": [
+                {
+                  "type": "IfcTextStyle",
+                  "name": "Label",
+                  "textFontStyle": {
+                    "type": "IfcTextStyleFontModel",
+                    "name": "Label",
+                    "fontFamily": [
+                      "sans-serif"
+                    ],
+                    "fontSize": {
+                      "type": "IfcPositiveLengthMeasure",
+                      "value": 0.12
+                    }
+                  },
+                  "modelOrDraughting": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "ofProductRepresentation": [
+        {
+          "type": "IfcProductDefinitionShape",
+          "representations": [
+            {
+              "type": "IfcShapeRepresentation",
+              "ref": "99af00b8-e781-4187-abf0-ed401e8802c7"
+            }
+          ]
+        }
+      ],
+      "globalId": "99af00b8-e781-4187-abf0-ed401e8802c7"
+    },
+    {
+      "type": "IfcShapeRepresentation",
+      "contextOfItems": {
+        "type": "IfcGeometricRepresentationSubContext",
+        "ref": "7e63dcee-4f74-41ec-807f-f6a569cc4348"
+      },
+      "representationIdentifier": "Body",
+      "representationType": "SweptSolid",
+      "items": [
+        {
+          "type": "IfcExtrudedAreaSolid",
+          "sweptArea": {
+            "type": "IfcRectangleProfileDef",
+            "profileType": "AREA",
+            "xDim": 1.0,
+            "yDim": 0.2
+          },
+          "position": {
+            "type": "IfcAxis2Placement3D",
+            "location": {
+              "type": "IfcCartesianPoint",
+              "coordinates": [
+                0.5,
+                0.1,
+                0.0
+              ]
+            }
+          },
+          "extrudedDirection": {
+            "type": "IfcDirection",
+            "directionRatios": [
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          "depth": 1.0,
+          "styledByItem": [
+            {
+              "type": "IfcStyledItem",
+              "styles": [
+                {
+                  "type": "IfcSurfaceStyle",
+                  "name": "FreeCAD Green",
+                  "side": "BOTH",
+                  "styles": [
+                    {
+                      "type": "IfcSurfaceStyleRendering",
+                      "surfaceColour": {
+                        "type": "IfcColourRgb",
+                        "red": 0.2,
+                        "green": 0.7,
+                        "blue": 0.2
+                      },
+                      "transparency": 0.3,
+                      "reflectanceMethod": "FLAT"
+                    }
+                  ]
+                }
+              ],
+              "name": "FreeCAD Green"
+            }
+          ]
+        }
+      ],
+      "ofProductRepresentation": [
+        {
+          "type": "IfcProductDefinitionShape",
+          "representations": [
+            {
+              "type": "IfcShapeRepresentation",
+              "ref": "493a6296-eec1-4114-ac2c-646fdf3ba1aa"
+            }
+          ]
+        }
+      ],
+      "globalId": "493a6296-eec1-4114-ac2c-646fdf3ba1aa"
+    },
+    {
+      "type": "IfcShapeRepresentation",
+      "contextOfItems": {
+        "type": "IfcGeometricRepresentationSubContext",
+        "ref": "16c0ef80-3d5d-44b3-b898-885a6e1beee9"
+      },
+      "representationIdentifier": "Annotation",
+      "representationType": "Annotation2D",
+      "items": [
+        {
+          "type": "IfcTextLiteral",
+          "literal": "G: texture",
+          "placement": {
+            "type": "IfcAxis2Placement3D",
+            "location": {
+              "type": "IfcCartesianPoint",
+              "coordinates": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "axis": {
+              "type": "IfcDirection",
+              "directionRatios": [
+                0.0,
+                -1.0,
+                0.0
+              ]
+            },
+            "refDirection": {
+              "type": "IfcDirection",
+              "directionRatios": [
+                1.0,
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "path": "RIGHT",
+          "styledByItem": [
+            {
+              "type": "IfcStyledItem",
+              "styles": [
+                {
+                  "type": "IfcTextStyle",
+                  "name": "Label",
+                  "textFontStyle": {
+                    "type": "IfcTextStyleFontModel",
+                    "name": "Label",
+                    "fontFamily": [
+                      "sans-serif"
+                    ],
+                    "fontSize": {
+                      "type": "IfcPositiveLengthMeasure",
+                      "value": 0.12
+                    }
+                  },
+                  "modelOrDraughting": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "ofProductRepresentation": [
+        {
+          "type": "IfcProductDefinitionShape",
+          "representations": [
+            {
+              "type": "IfcShapeRepresentation",
+              "ref": "78586ff8-3968-43f6-8f26-132f59e5701e"
+            }
+          ]
+        }
+      ],
+      "globalId": "78586ff8-3968-43f6-8f26-132f59e5701e"
+    },
+    {
+      "type": "IfcShapeRepresentation",
+      "contextOfItems": {
+        "type": "IfcGeometricRepresentationSubContext",
+        "ref": "7e63dcee-4f74-41ec-807f-f6a569cc4348"
+      },
+      "representationIdentifier": "Body",
+      "representationType": "SweptSolid",
+      "items": [
+        {
+          "type": "IfcExtrudedAreaSolid",
+          "sweptArea": {
+            "type": "IfcRectangleProfileDef",
+            "profileType": "AREA",
+            "xDim": 1.0,
+            "yDim": 0.2
+          },
+          "position": {
+            "type": "IfcAxis2Placement3D",
+            "location": {
+              "type": "IfcCartesianPoint",
+              "coordinates": [
+                0.5,
+                0.1,
+                0.0
+              ]
+            }
+          },
+          "extrudedDirection": {
+            "type": "IfcDirection",
+            "directionRatios": [
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          "depth": 1.0
+        }
+      ],
+      "ofProductRepresentation": [
+        {
+          "type": "IfcProductDefinitionShape",
+          "representations": [
+            {
+              "type": "IfcShapeRepresentation",
+              "ref": "aa6d87fc-292e-42ff-8d44-7d0e47f4f49c"
+            }
+          ]
+        }
+      ],
+      "globalId": "aa6d87fc-292e-42ff-8d44-7d0e47f4f49c"
+    },
+    {
+      "type": "IfcShapeRepresentation",
+      "contextOfItems": {
+        "type": "IfcGeometricRepresentationSubContext",
+        "ref": "16c0ef80-3d5d-44b3-b898-885a6e1beee9"
+      },
+      "representationIdentifier": "Annotation",
+      "representationType": "Annotation2D",
+      "items": [
+        {
+          "type": "IfcTextLiteral",
+          "literal": "H: texture + transp.",
+          "placement": {
+            "type": "IfcAxis2Placement3D",
+            "location": {
+              "type": "IfcCartesianPoint",
+              "coordinates": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "axis": {
+              "type": "IfcDirection",
+              "directionRatios": [
+                0.0,
+                -1.0,
+                0.0
+              ]
+            },
+            "refDirection": {
+              "type": "IfcDirection",
+              "directionRatios": [
+                1.0,
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "path": "RIGHT",
+          "styledByItem": [
+            {
+              "type": "IfcStyledItem",
+              "styles": [
+                {
+                  "type": "IfcTextStyle",
+                  "name": "Label",
+                  "textFontStyle": {
+                    "type": "IfcTextStyleFontModel",
+                    "name": "Label",
+                    "fontFamily": [
+                      "sans-serif"
+                    ],
+                    "fontSize": {
+                      "type": "IfcPositiveLengthMeasure",
+                      "value": 0.12
+                    }
+                  },
+                  "modelOrDraughting": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "ofProductRepresentation": [
+        {
+          "type": "IfcProductDefinitionShape",
+          "representations": [
+            {
+              "type": "IfcShapeRepresentation",
+              "ref": "f37672cf-94d6-4e63-b75f-6351e7a5095e"
+            }
+          ]
+        }
+      ],
+      "globalId": "f37672cf-94d6-4e63-b75f-6351e7a5095e"
+    },
+    {
+      "type": "IfcShapeRepresentation",
+      "contextOfItems": {
+        "type": "IfcGeometricRepresentationSubContext",
+        "ref": "7e63dcee-4f74-41ec-807f-f6a569cc4348"
+      },
+      "representationIdentifier": "Body",
+      "representationType": "SweptSolid",
+      "items": [
+        {
+          "type": "IfcExtrudedAreaSolid",
+          "sweptArea": {
+            "type": "IfcRectangleProfileDef",
+            "profileType": "AREA",
+            "xDim": 1.0,
+            "yDim": 0.2
+          },
+          "position": {
+            "type": "IfcAxis2Placement3D",
+            "location": {
+              "type": "IfcCartesianPoint",
+              "coordinates": [
+                0.5,
+                0.1,
+                0.0
+              ]
+            }
+          },
+          "extrudedDirection": {
+            "type": "IfcDirection",
+            "directionRatios": [
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          "depth": 1.0
+        }
+      ],
+      "ofProductRepresentation": [
+        {
+          "type": "IfcProductDefinitionShape",
+          "representations": [
+            {
+              "type": "IfcShapeRepresentation",
+              "ref": "af3fd98d-a18a-4a07-9d3f-7f225b6943e3"
+            }
+          ]
+        }
+      ],
+      "globalId": "af3fd98d-a18a-4a07-9d3f-7f225b6943e3"
+    },
+    {
+      "type": "IfcShapeRepresentation",
+      "contextOfItems": {
+        "type": "IfcGeometricRepresentationSubContext",
+        "ref": "16c0ef80-3d5d-44b3-b898-885a6e1beee9"
+      },
+      "representationIdentifier": "Annotation",
+      "representationType": "Annotation2D",
+      "items": [
+        {
+          "type": "IfcTextLiteral",
+          "literal": "I: window",
+          "placement": {
+            "type": "IfcAxis2Placement3D",
+            "location": {
+              "type": "IfcCartesianPoint",
+              "coordinates": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "axis": {
+              "type": "IfcDirection",
+              "directionRatios": [
+                0.0,
+                -1.0,
+                0.0
+              ]
+            },
+            "refDirection": {
+              "type": "IfcDirection",
+              "directionRatios": [
+                1.0,
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "path": "RIGHT",
+          "styledByItem": [
+            {
+              "type": "IfcStyledItem",
+              "styles": [
+                {
+                  "type": "IfcTextStyle",
+                  "name": "Label",
+                  "textFontStyle": {
+                    "type": "IfcTextStyleFontModel",
+                    "name": "Label",
+                    "fontFamily": [
+                      "sans-serif"
+                    ],
+                    "fontSize": {
+                      "type": "IfcPositiveLengthMeasure",
+                      "value": 0.12
+                    }
+                  },
+                  "modelOrDraughting": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "ofProductRepresentation": [
+        {
+          "type": "IfcProductDefinitionShape",
+          "representations": [
+            {
+              "type": "IfcShapeRepresentation",
+              "ref": "72dea936-f6fa-4b2c-8cb2-78ee3fa84ec6"
+            }
+          ]
+        }
+      ],
+      "globalId": "72dea936-f6fa-4b2c-8cb2-78ee3fa84ec6"
+    },
+    {
+      "type": "IfcShapeRepresentation",
+      "contextOfItems": {
+        "type": "IfcGeometricRepresentationSubContext",
+        "ref": "7e63dcee-4f74-41ec-807f-f6a569cc4348"
+      },
+      "representationIdentifier": "Body",
+      "representationType": "SweptSolid",
+      "items": [
+        {
+          "type": "IfcExtrudedAreaSolid",
+          "sweptArea": {
+            "type": "IfcRectangleProfileDef",
+            "profileType": "AREA",
+            "xDim": 1.0,
+            "yDim": 0.2
+          },
+          "position": {
+            "type": "IfcAxis2Placement3D",
+            "location": {
+              "type": "IfcCartesianPoint",
+              "coordinates": [
+                0.5,
+                0.1,
+                0.0
+              ]
+            }
+          },
+          "extrudedDirection": {
+            "type": "IfcDirection",
+            "directionRatios": [
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          "depth": 0.1,
+          "styledByItem": [
+            {
+              "type": "IfcStyledItem",
+              "styles": [
+                {
+                  "type": "IfcSurfaceStyle",
+                  "name": "Wood",
+                  "side": "BOTH",
+                  "styles": [
+                    {
+                      "type": "IfcSurfaceStyleShading",
+                      "surfaceColour": {
+                        "type": "IfcColourRgb",
+                        "red": 0.8,
+                        "green": 0.2,
+                        "blue": 0.1
+                      },
+                      "transparency": 0.0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "IfcExtrudedAreaSolid",
+          "sweptArea": {
+            "type": "IfcRectangleProfileDef",
+            "profileType": "AREA",
+            "xDim": 1.0,
+            "yDim": 0.2
+          },
+          "position": {
+            "type": "IfcAxis2Placement3D",
+            "location": {
+              "type": "IfcCartesianPoint",
+              "coordinates": [
+                0.5,
+                0.1,
+                0.9
+              ]
+            }
+          },
+          "extrudedDirection": {
+            "type": "IfcDirection",
+            "directionRatios": [
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          "depth": 0.09999999999999998,
+          "styledByItem": [
+            {
+              "type": "IfcStyledItem",
+              "styles": [
+                {
+                  "type": "IfcSurfaceStyle",
+                  "name": "Wood",
+                  "side": "BOTH",
+                  "styles": [
+                    {
+                      "type": "IfcSurfaceStyleShading",
+                      "surfaceColour": {
+                        "type": "IfcColourRgb",
+                        "red": 0.8,
+                        "green": 0.2,
+                        "blue": 0.1
+                      },
+                      "transparency": 0.0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "IfcExtrudedAreaSolid",
+          "sweptArea": {
+            "type": "IfcRectangleProfileDef",
+            "profileType": "AREA",
+            "xDim": 0.1,
+            "yDim": 0.2
+          },
+          "position": {
+            "type": "IfcAxis2Placement3D",
+            "location": {
+              "type": "IfcCartesianPoint",
+              "coordinates": [
+                0.05,
+                0.1,
+                0.1
+              ]
+            }
+          },
+          "extrudedDirection": {
+            "type": "IfcDirection",
+            "directionRatios": [
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          "depth": 0.8,
+          "styledByItem": [
+            {
+              "type": "IfcStyledItem",
+              "styles": [
+                {
+                  "type": "IfcSurfaceStyle",
+                  "name": "Wood",
+                  "side": "BOTH",
+                  "styles": [
+                    {
+                      "type": "IfcSurfaceStyleShading",
+                      "surfaceColour": {
+                        "type": "IfcColourRgb",
+                        "red": 0.8,
+                        "green": 0.2,
+                        "blue": 0.1
+                      },
+                      "transparency": 0.0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "IfcExtrudedAreaSolid",
+          "sweptArea": {
+            "type": "IfcRectangleProfileDef",
+            "profileType": "AREA",
+            "xDim": 0.09999999999999998,
+            "yDim": 0.2
+          },
+          "position": {
+            "type": "IfcAxis2Placement3D",
+            "location": {
+              "type": "IfcCartesianPoint",
+              "coordinates": [
+                0.95,
+                0.1,
+                0.1
+              ]
+            }
+          },
+          "extrudedDirection": {
+            "type": "IfcDirection",
+            "directionRatios": [
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          "depth": 0.8,
+          "styledByItem": [
+            {
+              "type": "IfcStyledItem",
+              "styles": [
+                {
+                  "type": "IfcSurfaceStyle",
+                  "name": "Wood",
+                  "side": "BOTH",
+                  "styles": [
+                    {
+                      "type": "IfcSurfaceStyleShading",
+                      "surfaceColour": {
+                        "type": "IfcColourRgb",
+                        "red": 0.8,
+                        "green": 0.2,
+                        "blue": 0.1
+                      },
+                      "transparency": 0.0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "IfcExtrudedAreaSolid",
+          "sweptArea": {
+            "type": "IfcRectangleProfileDef",
+            "profileType": "AREA",
+            "xDim": 0.8,
+            "yDim": 0.020000000000000004
+          },
+          "position": {
+            "type": "IfcAxis2Placement3D",
+            "location": {
+              "type": "IfcCartesianPoint",
+              "coordinates": [
+                0.5,
+                0.1,
+                0.1
+              ]
+            }
+          },
+          "extrudedDirection": {
+            "type": "IfcDirection",
+            "directionRatios": [
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          "depth": 0.8,
+          "styledByItem": [
+            {
+              "type": "IfcStyledItem",
+              "styles": [
+                {
+                  "type": "IfcSurfaceStyle",
+                  "name": "Glass",
+                  "side": "BOTH",
+                  "styles": [
+                    {
+                      "type": "IfcSurfaceStyleShading",
+                      "surfaceColour": {
+                        "type": "IfcColourRgb",
+                        "red": 0.3,
+                        "green": 0.5,
+                        "blue": 0.9
+                      },
+                      "transparency": 0.6
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "ofProductRepresentation": [
+        {
+          "type": "IfcProductDefinitionShape",
+          "representations": [
+            {
+              "type": "IfcShapeRepresentation",
+              "ref": "3f05cb71-1705-4e2e-9efc-2b8e2d950ff0"
+            }
+          ]
+        }
+      ],
+      "globalId": "3f05cb71-1705-4e2e-9efc-2b8e2d950ff0"
+    },
+    {
+      "type": "IfcGeometricRepresentationContext",
+      "contextType": "Model",
+      "coordinateSpaceDimension": 3,
+      "precision": 1e-05,
+      "worldCoordinateSystem": {
+        "type": "IfcAxis2Placement3D",
+        "location": {
+          "type": "IfcCartesianPoint",
+          "coordinates": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "axis": {
+          "type": "IfcDirection",
+          "directionRatios": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "refDirection": {
+          "type": "IfcDirection",
+          "directionRatios": [
+            1.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "hasSubContexts": [
+        {
+          "type": "IfcGeometricRepresentationSubContext",
+          "ref": "7e63dcee-4f74-41ec-807f-f6a569cc4348"
+        },
+        {
+          "type": "IfcGeometricRepresentationSubContext",
+          "ref": "16c0ef80-3d5d-44b3-b898-885a6e1beee9"
+        }
+      ],
+      "globalId": "471be1e4-2e60-4100-9ba5-a51d1a452375"
+    },
+    {
+      "type": "IfcGeometricRepresentationSubContext",
+      "contextIdentifier": "Body",
+      "contextType": "Model",
+      "parentContext": {
+        "type": "IfcGeometricRepresentationContext",
+        "ref": "471be1e4-2e60-4100-9ba5-a51d1a452375"
+      },
+      "targetView": "MODEL_VIEW",
+      "representationsInContext": [
+        {
+          "type": "IfcShapeRepresentation",
+          "ref": "17373a00-720b-4348-ba42-004746114bcf"
+        },
+        {
+          "type": "IfcShapeRepresentation",
+          "ref": "aa3432e4-c53a-4ea9-88ff-5daf1de6ad92"
+        },
+        {
+          "type": "IfcShapeRepresentation",
+          "ref": "1f7d6284-1704-4bfb-9f2b-8152f258ff8a"
+        },
+        {
+          "type": "IfcShapeRepresentation",
+          "ref": "d996ac9e-7234-4b56-99e0-985c9aaa2e8d"
+        },
+        {
+          "type": "IfcShapeRepresentation",
+          "ref": "b3a2efe4-7729-4887-bbe5-c1424090e701"
+        },
+        {
+          "type": "IfcShapeRepresentation",
+          "ref": "b9f50ae9-26c3-49bb-b2ea-7ae4edb11577"
+        },
+        {
+          "type": "IfcShapeRepresentation",
+          "ref": "e6bc79cb-2165-4528-aaf7-9d797f543688"
+        },
+        {
+          "type": "IfcShapeRepresentation",
+          "ref": "493a6296-eec1-4114-ac2c-646fdf3ba1aa"
+        },
+        {
+          "type": "IfcShapeRepresentation",
+          "ref": "aa6d87fc-292e-42ff-8d44-7d0e47f4f49c"
+        },
+        {
+          "type": "IfcShapeRepresentation",
+          "ref": "af3fd98d-a18a-4a07-9d3f-7f225b6943e3"
+        },
+        {
+          "type": "IfcShapeRepresentation",
+          "ref": "3f05cb71-1705-4e2e-9efc-2b8e2d950ff0"
+        },
+        {
+          "type": "IfcStyledRepresentation",
+          "contextOfItems": {
+            "type": "IfcGeometricRepresentationSubContext",
+            "ref": "7e63dcee-4f74-41ec-807f-f6a569cc4348"
+          },
+          "representationIdentifier": "Body",
+          "items": [
+            {
+              "type": "IfcStyledItem",
+              "styles": [
+                {
+                  "type": "IfcSurfaceStyle",
+                  "name": "Wood",
+                  "side": "BOTH",
+                  "styles": [
+                    {
+                      "type": "IfcSurfaceStyleShading",
+                      "surfaceColour": {
+                        "type": "IfcColourRgb",
+                        "red": 0.8,
+                        "green": 0.2,
+                        "blue": 0.1
+                      },
+                      "transparency": 0.0
+                    }
+                  ]
+                }
+              ],
+              "name": "Wood"
+            }
+          ]
+        },
+        {
+          "type": "IfcStyledRepresentation",
+          "contextOfItems": {
+            "type": "IfcGeometricRepresentationSubContext",
+            "ref": "7e63dcee-4f74-41ec-807f-f6a569cc4348"
+          },
+          "representationIdentifier": "Body",
+          "items": [
+            {
+              "type": "IfcStyledItem",
+              "styles": [
+                {
+                  "type": "IfcSurfaceStyle",
+                  "name": "Glass",
+                  "side": "BOTH",
+                  "styles": [
+                    {
+                      "type": "IfcSurfaceStyleShading",
+                      "surfaceColour": {
+                        "type": "IfcColourRgb",
+                        "red": 0.3,
+                        "green": 0.5,
+                        "blue": 0.9
+                      },
+                      "transparency": 0.6
+                    }
+                  ]
+                }
+              ],
+              "name": "Glass"
+            }
+          ]
+        },
+        {
+          "type": "IfcStyledRepresentation",
+          "contextOfItems": {
+            "type": "IfcGeometricRepresentationSubContext",
+            "ref": "7e63dcee-4f74-41ec-807f-f6a569cc4348"
+          },
+          "representationIdentifier": "Body",
+          "items": [
+            {
+              "type": "IfcStyledItem",
+              "styles": [
+                {
+                  "type": "IfcSurfaceStyle",
+                  "name": "Wood Textured",
+                  "side": "BOTH",
+                  "styles": [
+                    {
+                      "type": "IfcSurfaceStyleRendering",
+                      "surfaceColour": {
+                        "type": "IfcColourRgb",
+                        "red": 0.6,
+                        "green": 0.4,
+                        "blue": 0.2
+                      },
+                      "transparency": 0.0,
+                      "diffuseColour": {
+                        "type": "IfcColourRgb",
+                        "red": 0.6,
+                        "green": 0.4,
+                        "blue": 0.2
+                      },
+                      "reflectanceMethod": "NOTDEFINED"
+                    },
+                    {
+                      "type": "IfcSurfaceStyleWithTextures",
+                      "textures": [
+                        {
+                          "type": "IfcImageTexture",
+                          "repeatS": true,
+                          "repeatT": true,
+                          "mode": "DIFFUSE",
+                          "uRLReference": "../../textures/bois5.png"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "name": "Wood Textured"
+            }
+          ]
+        },
+        {
+          "type": "IfcStyledRepresentation",
+          "contextOfItems": {
+            "type": "IfcGeometricRepresentationSubContext",
+            "ref": "7e63dcee-4f74-41ec-807f-f6a569cc4348"
+          },
+          "representationIdentifier": "Body",
+          "items": [
+            {
+              "type": "IfcStyledItem",
+              "styles": [
+                {
+                  "type": "IfcSurfaceStyle",
+                  "name": "Wood Textured Transparent",
+                  "side": "BOTH",
+                  "styles": [
+                    {
+                      "type": "IfcSurfaceStyleRendering",
+                      "surfaceColour": {
+                        "type": "IfcColourRgb",
+                        "red": 0.6,
+                        "green": 0.4,
+                        "blue": 0.2
+                      },
+                      "transparency": 0.6,
+                      "diffuseColour": {
+                        "type": "IfcColourRgb",
+                        "red": 0.6,
+                        "green": 0.4,
+                        "blue": 0.2
+                      },
+                      "reflectanceMethod": "NOTDEFINED"
+                    },
+                    {
+                      "type": "IfcSurfaceStyleWithTextures",
+                      "textures": [
+                        {
+                          "type": "IfcImageTexture",
+                          "repeatS": true,
+                          "repeatT": true,
+                          "mode": "DIFFUSE",
+                          "uRLReference": "../../textures/bois5.png"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "name": "Wood Textured Transparent"
+            }
+          ]
+        }
+      ],
+      "globalId": "7e63dcee-4f74-41ec-807f-f6a569cc4348"
+    },
+    {
+      "type": "IfcGeometricRepresentationSubContext",
+      "contextIdentifier": "Annotation",
+      "contextType": "Model",
+      "parentContext": {
+        "type": "IfcGeometricRepresentationContext",
+        "ref": "471be1e4-2e60-4100-9ba5-a51d1a452375"
+      },
+      "targetView": "MODEL_VIEW",
+      "representationsInContext": [
+        {
+          "type": "IfcShapeRepresentation",
+          "ref": "4f02cb79-6a52-4460-a596-2bb602156519"
+        },
+        {
+          "type": "IfcShapeRepresentation",
+          "ref": "79f6af2b-b3a0-4360-b4ec-153c818b6b56"
+        },
+        {
+          "type": "IfcShapeRepresentation",
+          "ref": "6f45c1f6-7561-4ef7-abef-2698a9daa16e"
+        },
+        {
+          "type": "IfcShapeRepresentation",
+          "ref": "aef207d7-4b17-46e0-a7b3-be47d428b61f"
+        },
+        {
+          "type": "IfcShapeRepresentation",
+          "ref": "866bbb9f-b237-4ed3-8481-27301c360ec8"
+        },
+        {
+          "type": "IfcShapeRepresentation",
+          "ref": "99af00b8-e781-4187-abf0-ed401e8802c7"
+        },
+        {
+          "type": "IfcShapeRepresentation",
+          "ref": "78586ff8-3968-43f6-8f26-132f59e5701e"
+        },
+        {
+          "type": "IfcShapeRepresentation",
+          "ref": "f37672cf-94d6-4e63-b75f-6351e7a5095e"
+        },
+        {
+          "type": "IfcShapeRepresentation",
+          "ref": "72dea936-f6fa-4b2c-8cb2-78ee3fa84ec6"
+        }
+      ],
+      "globalId": "16c0ef80-3d5d-44b3-b898-885a6e1beee9"
+    },
+    {
+      "type": "IfcRelAssociatesMaterial",
+      "globalId": "67d459e3-55d1-4da1-8b19-ead6068d208d",
+      "relatedObjects": [
+        {
+          "type": "IfcBuildingElementProxy",
+          "ref": "ea6b4c51-644a-484b-91e4-e64006361c58"
+        },
+        {
+          "type": "IfcBuildingElementProxy",
+          "ref": "c7e6af50-8c29-40da-b42b-53d606c1a345"
+        },
+        {
+          "type": "IfcBuildingElementProxyType",
+          "ref": "57ffc951-cf0e-4e76-a389-91c1a13e3bd3"
+        }
+      ],
+      "relatingMaterial": {
+        "type": "IfcMaterial",
+        "name": "Wood",
+        "category": "wood",
+        "hasRepresentation": [
+          {
+            "type": "IfcMaterialDefinitionRepresentation",
+            "representations": [
+              {
+                "type": "IfcStyledRepresentation",
+                "contextOfItems": {
+                  "type": "IfcGeometricRepresentationSubContext",
+                  "ref": "7e63dcee-4f74-41ec-807f-f6a569cc4348"
+                },
+                "representationIdentifier": "Body",
+                "items": [
+                  {
+                    "type": "IfcStyledItem",
+                    "styles": [
+                      {
+                        "type": "IfcSurfaceStyle",
+                        "name": "Wood",
+                        "side": "BOTH",
+                        "styles": [
+                          {
+                            "type": "IfcSurfaceStyleShading",
+                            "surfaceColour": {
+                              "type": "IfcColourRgb",
+                              "red": 0.8,
+                              "green": 0.2,
+                              "blue": 0.1
+                            },
+                            "transparency": 0.0
+                          }
+                        ]
+                      }
+                    ],
+                    "name": "Wood"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "IfcRelAssociatesMaterial",
+      "globalId": "60617b5b-ccdf-4f15-91aa-0d3832e8c724",
+      "relatedObjects": [
+        {
+          "type": "IfcBuildingElementProxy",
+          "ref": "4a6b337f-3bf8-48a5-baf2-9d921290ea05"
+        }
+      ],
+      "relatingMaterial": {
+        "type": "IfcMaterialLayerSet",
+        "materialLayers": [
+          {
+            "type": "IfcMaterialLayer",
+            "material": {
+              "type": "IfcMaterial",
+              "name": "Glass",
+              "category": "glass",
+              "hasRepresentation": [
+                {
+                  "type": "IfcMaterialDefinitionRepresentation",
+                  "representations": [
+                    {
+                      "type": "IfcStyledRepresentation",
+                      "contextOfItems": {
+                        "type": "IfcGeometricRepresentationSubContext",
+                        "ref": "7e63dcee-4f74-41ec-807f-f6a569cc4348"
+                      },
+                      "representationIdentifier": "Body",
+                      "items": [
+                        {
+                          "type": "IfcStyledItem",
+                          "styles": [
+                            {
+                              "type": "IfcSurfaceStyle",
+                              "name": "Glass",
+                              "side": "BOTH",
+                              "styles": [
+                                {
+                                  "type": "IfcSurfaceStyleShading",
+                                  "surfaceColour": {
+                                    "type": "IfcColourRgb",
+                                    "red": 0.3,
+                                    "green": 0.5,
+                                    "blue": 0.9
+                                  },
+                                  "transparency": 0.6
+                                }
+                              ]
+                            }
+                          ],
+                          "name": "Glass"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            "layerThickness": 0.1
+          },
+          {
+            "type": "IfcMaterialLayer",
+            "material": {
+              "type": "IfcMaterial",
+              "name": "Wood",
+              "category": "wood",
+              "hasRepresentation": [
+                {
+                  "type": "IfcMaterialDefinitionRepresentation",
+                  "representations": [
+                    {
+                      "type": "IfcStyledRepresentation",
+                      "contextOfItems": {
+                        "type": "IfcGeometricRepresentationSubContext",
+                        "ref": "7e63dcee-4f74-41ec-807f-f6a569cc4348"
+                      },
+                      "representationIdentifier": "Body",
+                      "items": [
+                        {
+                          "type": "IfcStyledItem",
+                          "styles": [
+                            {
+                              "type": "IfcSurfaceStyle",
+                              "name": "Wood",
+                              "side": "BOTH",
+                              "styles": [
+                                {
+                                  "type": "IfcSurfaceStyleShading",
+                                  "surfaceColour": {
+                                    "type": "IfcColourRgb",
+                                    "red": 0.8,
+                                    "green": 0.2,
+                                    "blue": 0.1
+                                  },
+                                  "transparency": 0.0
+                                }
+                              ]
+                            }
+                          ],
+                          "name": "Wood"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            "layerThickness": 0.1
+          }
+        ],
+        "layerSetName": "Glass and Wood"
+      }
+    },
+    {
+      "type": "IfcRelAssociatesMaterial",
+      "globalId": "ec844e32-155d-4214-840d-628deb9e246c",
+      "relatedObjects": [
+        {
+          "type": "IfcBuildingElementProxy",
+          "ref": "06ceb42c-def3-4166-ad8b-01e945aac879"
+        }
+      ],
+      "relatingMaterial": {
+        "type": "IfcMaterial",
+        "name": "Wood Textured",
+        "category": "wood",
+        "hasRepresentation": [
+          {
+            "type": "IfcMaterialDefinitionRepresentation",
+            "representations": [
+              {
+                "type": "IfcStyledRepresentation",
+                "contextOfItems": {
+                  "type": "IfcGeometricRepresentationSubContext",
+                  "ref": "7e63dcee-4f74-41ec-807f-f6a569cc4348"
+                },
+                "representationIdentifier": "Body",
+                "items": [
+                  {
+                    "type": "IfcStyledItem",
+                    "styles": [
+                      {
+                        "type": "IfcSurfaceStyle",
+                        "name": "Wood Textured",
+                        "side": "BOTH",
+                        "styles": [
+                          {
+                            "type": "IfcSurfaceStyleRendering",
+                            "surfaceColour": {
+                              "type": "IfcColourRgb",
+                              "red": 0.6,
+                              "green": 0.4,
+                              "blue": 0.2
+                            },
+                            "transparency": 0.0,
+                            "diffuseColour": {
+                              "type": "IfcColourRgb",
+                              "red": 0.6,
+                              "green": 0.4,
+                              "blue": 0.2
+                            },
+                            "reflectanceMethod": "NOTDEFINED"
+                          },
+                          {
+                            "type": "IfcSurfaceStyleWithTextures",
+                            "textures": [
+                              {
+                                "type": "IfcImageTexture",
+                                "repeatS": true,
+                                "repeatT": true,
+                                "mode": "DIFFUSE",
+                                "uRLReference": "../../textures/bois5.png"
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ],
+                    "name": "Wood Textured"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "IfcRelAssociatesMaterial",
+      "globalId": "abdbd571-21a3-4c43-ad24-0d2eaaecd1cb",
+      "relatedObjects": [
+        {
+          "type": "IfcBuildingElementProxy",
+          "ref": "3f3ee461-345f-4810-924b-bfeb9e64e690"
+        }
+      ],
+      "relatingMaterial": {
+        "type": "IfcMaterial",
+        "name": "Wood Textured Transparent",
+        "category": "wood",
+        "hasRepresentation": [
+          {
+            "type": "IfcMaterialDefinitionRepresentation",
+            "representations": [
+              {
+                "type": "IfcStyledRepresentation",
+                "contextOfItems": {
+                  "type": "IfcGeometricRepresentationSubContext",
+                  "ref": "7e63dcee-4f74-41ec-807f-f6a569cc4348"
+                },
+                "representationIdentifier": "Body",
+                "items": [
+                  {
+                    "type": "IfcStyledItem",
+                    "styles": [
+                      {
+                        "type": "IfcSurfaceStyle",
+                        "name": "Wood Textured Transparent",
+                        "side": "BOTH",
+                        "styles": [
+                          {
+                            "type": "IfcSurfaceStyleRendering",
+                            "surfaceColour": {
+                              "type": "IfcColourRgb",
+                              "red": 0.6,
+                              "green": 0.4,
+                              "blue": 0.2
+                            },
+                            "transparency": 0.6,
+                            "diffuseColour": {
+                              "type": "IfcColourRgb",
+                              "red": 0.6,
+                              "green": 0.4,
+                              "blue": 0.2
+                            },
+                            "reflectanceMethod": "NOTDEFINED"
+                          },
+                          {
+                            "type": "IfcSurfaceStyleWithTextures",
+                            "textures": [
+                              {
+                                "type": "IfcImageTexture",
+                                "repeatS": true,
+                                "repeatT": true,
+                                "mode": "DIFFUSE",
+                                "uRLReference": "../../textures/bois5.png"
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ],
+                    "name": "Wood Textured Transparent"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "IfcRelAssociatesMaterial",
+      "globalId": "04f9b1dd-e3ef-49bc-8591-7bd3a77fbe2f",
+      "relatedObjects": [
+        {
+          "type": "IfcWindow",
+          "ref": "60d7c966-d552-405c-94d2-070f6e94fbc9"
+        }
+      ],
+      "relatingMaterial": {
+        "type": "IfcMaterialConstituentSet",
+        "name": "Window",
+        "materialConstituents": [
+          {
+            "type": "IfcMaterialConstituent",
+            "name": "Framing",
+            "material": {
+              "type": "IfcMaterial",
+              "name": "Wood",
+              "category": "wood",
+              "hasRepresentation": [
+                {
+                  "type": "IfcMaterialDefinitionRepresentation",
+                  "representations": [
+                    {
+                      "type": "IfcStyledRepresentation",
+                      "contextOfItems": {
+                        "type": "IfcGeometricRepresentationSubContext",
+                        "ref": "7e63dcee-4f74-41ec-807f-f6a569cc4348"
+                      },
+                      "representationIdentifier": "Body",
+                      "items": [
+                        {
+                          "type": "IfcStyledItem",
+                          "styles": [
+                            {
+                              "type": "IfcSurfaceStyle",
+                              "name": "Wood",
+                              "side": "BOTH",
+                              "styles": [
+                                {
+                                  "type": "IfcSurfaceStyleShading",
+                                  "surfaceColour": {
+                                    "type": "IfcColourRgb",
+                                    "red": 0.8,
+                                    "green": 0.2,
+                                    "blue": 0.1
+                                  },
+                                  "transparency": 0.0
+                                }
+                              ]
+                            }
+                          ],
+                          "name": "Wood"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          {
+            "type": "IfcMaterialConstituent",
+            "name": "Glazing",
+            "material": {
+              "type": "IfcMaterial",
+              "name": "Glass",
+              "category": "glass",
+              "hasRepresentation": [
+                {
+                  "type": "IfcMaterialDefinitionRepresentation",
+                  "representations": [
+                    {
+                      "type": "IfcStyledRepresentation",
+                      "contextOfItems": {
+                        "type": "IfcGeometricRepresentationSubContext",
+                        "ref": "7e63dcee-4f74-41ec-807f-f6a569cc4348"
+                      },
+                      "representationIdentifier": "Body",
+                      "items": [
+                        {
+                          "type": "IfcStyledItem",
+                          "styles": [
+                            {
+                              "type": "IfcSurfaceStyle",
+                              "name": "Glass",
+                              "side": "BOTH",
+                              "styles": [
+                                {
+                                  "type": "IfcSurfaceStyleShading",
+                                  "surfaceColour": {
+                                    "type": "IfcColourRgb",
+                                    "red": 0.3,
+                                    "green": 0.5,
+                                    "blue": 0.9
+                                  },
+                                  "transparency": 0.6
+                                }
+                              ]
+                            }
+                          ],
+                          "name": "Glass"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "type": "IfcRelContainedInSpatialStructure",
+      "globalId": "7433f497-5f57-4b8e-ae85-d6821bd8ccef",
+      "relatedElements": [
+        {
+          "type": "IfcBuildingElementProxy",
+          "ref": "251cbbf9-0258-4faa-8411-5f69f47f8beb"
+        },
+        {
+          "type": "IfcBuildingElementProxy",
+          "ref": "4a6b337f-3bf8-48a5-baf2-9d921290ea05"
+        },
+        {
+          "type": "IfcBuildingElementProxy",
+          "ref": "3f3ee461-345f-4810-924b-bfeb9e64e690"
+        },
+        {
+          "type": "IfcBuildingElementProxy",
+          "ref": "b55a0382-e30f-4698-b5cc-8fcc483731c8"
+        },
+        {
+          "type": "IfcAnnotation",
+          "ref": "e700f08e-a59c-4665-9b93-3604f17b3f3e"
+        },
+        {
+          "type": "IfcBuildingElementProxy",
+          "ref": "dbce6c59-4d07-463f-be4d-bc4828dfaa13"
+        },
+        {
+          "type": "IfcBuildingElementProxy",
+          "ref": "06ceb42c-def3-4166-ad8b-01e945aac879"
+        },
+        {
+          "type": "IfcBuildingElementProxy",
+          "ref": "ea6b4c51-644a-484b-91e4-e64006361c58"
+        },
+        {
+          "type": "IfcAnnotation",
+          "ref": "785f613a-1d19-4bc9-891d-214f49df8e06"
+        },
+        {
+          "type": "IfcAnnotation",
+          "ref": "4d00deb5-d36e-4c73-af4a-789910848a8b"
+        },
+        {
+          "type": "IfcWindow",
+          "ref": "60d7c966-d552-405c-94d2-070f6e94fbc9"
+        },
+        {
+          "type": "IfcAnnotation",
+          "ref": "e82bf810-d37e-4919-958b-e0f337875a80"
+        },
+        {
+          "type": "IfcAnnotation",
+          "ref": "e2c79bc1-0141-44b1-a28b-80d77104edf4"
+        },
+        {
+          "type": "IfcBuildingElementProxy",
+          "ref": "860b1095-5790-41a9-9396-80995c979047"
+        },
+        {
+          "type": "IfcBuildingElementProxy",
+          "ref": "97027273-036f-4976-bce4-471cf4a0e1a5"
+        },
+        {
+          "type": "IfcAnnotation",
+          "ref": "b71d6a3e-db72-4b72-976f-d0a4887dce85"
+        },
+        {
+          "type": "IfcAnnotation",
+          "ref": "58ed0ded-1d0b-439a-8fd4-f958e2d7c140"
+        },
+        {
+          "type": "IfcAnnotation",
+          "ref": "102804c6-1894-44ac-85b8-09954f51ec76"
+        },
+        {
+          "type": "IfcBuildingElementProxy",
+          "ref": "c7e6af50-8c29-40da-b42b-53d606c1a345"
+        },
+        {
+          "type": "IfcAnnotation",
+          "ref": "58ec7a17-44fd-4764-a258-76fbed4ca626"
+        }
+      ],
+      "relatingStructure": {
+        "type": "IfcBuildingStorey",
+        "ref": "c630eaef-ca38-4695-8ddc-d80aced1e09c"
+      }
+    },
+    {
+      "type": "IfcRelAggregates",
+      "globalId": "d26cfe26-564d-46a7-916d-8d02eae9663b",
+      "relatingObject": {
+        "type": "IfcProject",
+        "ref": "73e060cb-38d2-455f-9bb9-ec7d8b2c8b66"
+      },
+      "relatedObjects": [
+        {
+          "type": "IfcSite",
+          "ref": "a498a20e-3be0-46e8-bf0f-b66574b302e3"
+        }
+      ]
+    },
+    {
+      "type": "IfcRelAggregates",
+      "globalId": "5e562abb-8ef2-4a91-a9a2-3fd7b089f8ab",
+      "relatingObject": {
+        "type": "IfcSite",
+        "ref": "a498a20e-3be0-46e8-bf0f-b66574b302e3"
+      },
+      "relatedObjects": [
+        {
+          "type": "IfcBuilding",
+          "ref": "bb43253f-7f90-437c-b3f9-98886f1647d5"
+        }
+      ]
+    },
+    {
+      "type": "IfcRelAggregates",
+      "globalId": "86a756bf-1b0b-4b4f-a76e-d63279bec18d",
+      "relatingObject": {
+        "type": "IfcBuilding",
+        "ref": "bb43253f-7f90-437c-b3f9-98886f1647d5"
+      },
+      "relatedObjects": [
+        {
+          "type": "IfcBuildingStorey",
+          "ref": "c630eaef-ca38-4695-8ddc-d80aced1e09c"
+        }
+      ]
+    },
+    {
+      "type": "IfcRelDefinesByType",
+      "globalId": "c02927b0-b512-424e-83a1-95462baf0e6f",
+      "relatedObjects": [
+        {
+          "type": "IfcBuildingElementProxy",
+          "ref": "251cbbf9-0258-4faa-8411-5f69f47f8beb"
+        }
+      ],
+      "relatingType": {
+        "type": "IfcBuildingElementProxyType",
+        "ref": "57ffc951-cf0e-4e76-a389-91c1a13e3bd3"
+      }
+    }
+  ]
+}

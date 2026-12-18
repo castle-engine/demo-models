@@ -1,0 +1,16 @@
+#X3D V4.0 utf8
+PROFILE Interchange
+
+# Wrapper around materials.ifcjson, only to define a good Viewpoint
+# for the screenshot (regenerate_screenshots.sh).
+#
+# Without it, the default camera looks at the model from the top,
+# since the IFC model has Z up.
+
+Viewpoint {
+  description "Look at all the test cases from the front, slightly above"
+  position 4.5 -8 0.8
+  orientation 1 0 0 1.404
+}
+
+Inline { url "materials.ifcjson" }
