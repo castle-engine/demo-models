@@ -1,0 +1,16 @@
+#X3D V4.0 utf8
+PROFILE Interchange
+
+# Wrapper around model.ifcjson, only to define a good Viewpoint
+# for the screenshot (regenerate_screenshots.sh).
+#
+# Without it, the default camera looks at the model from the top,
+# since the IFC model has Z up.
+
+Viewpoint {
+  description "Look at the house from the front-left, from above"
+  position -7.92 -9.11 10.60
+  orientation 0.84323 -0.29317 -0.45057 1.31440
+}
+
+Inline { url "model.ifcjson" }
